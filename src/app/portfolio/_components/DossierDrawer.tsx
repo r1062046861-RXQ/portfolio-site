@@ -298,7 +298,7 @@ export function DossierDrawer({
                   lineHeight: 1.7,
                 }}
               >
-                按实验性作品、影视动画、沉浸与三维空间、游戏作品与商业造物五大卷宗编目，获奖与旗舰代表置前，共 {allWorks.length} 件作品（其中 {allWorks.filter((w) => Boolean(w.media.gif)).length} 件含多镜循环 GIF 实录）。点击任意条目直接切入暗房主舞台。
+                按沉浸与三维空间、实验性作品、影视动画、游戏作品与商业造物五大卷宗编目，获奖与旗舰代表置前，共 {allWorks.length} 件作品（其中 {allWorks.filter((w) => Boolean(w.media.gif)).length} 件含多镜循环 GIF 实录）。点击任意条目直接切入暗房主舞台。
               </p>
 
               <div className="dx-filter-strip">

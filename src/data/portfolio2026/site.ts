@@ -2,9 +2,21 @@ import type { ChronologySiteConfig, VolumeMeta } from "./schema";
 
 export const VOLUMES: VolumeMeta[] = [
   {
-    id: "experimental",
+    id: "spatial",
     roman: "Ⅰ",
     code: "VOL / 01",
+    title: "沉浸与三维空间",
+    enTitle: "VR, 3D & Interactive Space",
+    shortLabel: "沉浸空间",
+    tagline: "VR 微缩剧场 · 真三维山水 · 山海立体书 · 离轴传送门",
+    description:
+      "涵盖 PICO/Quest 3 双端 VR 微缩剧场、360° 环形大空间、中美协《山海经》立体书、Blender 5.2 真三维范宽山水、非遗光学戏台与多视角 3DGS 重建。",
+    featuredLine: "一平方米的天气 · 折山叠海 · 纸上风潮 360° · 溪山候气 · 秦影亮子",
+  },
+  {
+    id: "experimental",
+    roman: "Ⅱ",
+    code: "VOL / 02",
     title: "实验性作品",
     enTitle: "Experimental Art & Film",
     shortLabel: "实验性",
@@ -15,8 +27,8 @@ export const VOLUMES: VolumeMeta[] = [
   },
   {
     id: "cinema",
-    roman: "Ⅱ",
-    code: "VOL / 02",
+    roman: "Ⅲ",
+    code: "VOL / 03",
     title: "影视动画",
     enTitle: "Cinema & Animation",
     shortLabel: "影视动画",
@@ -24,18 +36,6 @@ export const VOLUMES: VolumeMeta[] = [
     description:
       "以第十六届北京国际电影节《桥渡牵牛织女星》毛毡定格版领衔，呈现传统叙事框架下的手作毛毡定格动画、非遗视听蒙太奇与科学传播短片。",
     featuredLine: "桥渡牵牛织女星（毛毡版）· 菱境千年 · 轮到你了 · 黄粱一梦",
-  },
-  {
-    id: "spatial",
-    roman: "Ⅲ",
-    code: "VOL / 03",
-    title: "沉浸与三维空间",
-    enTitle: "VR, 3D & Interactive Space",
-    shortLabel: "沉浸空间",
-    tagline: "VR 微缩剧场 · 真三维山水 · 山海立体书 · 离轴传送门",
-    description:
-      "涵盖 PICO/Quest 3 双端 VR 微缩剧场、360° 环形大空间、中美协《山海经》立体书、Blender 5.2 真三维范宽山水、非遗光学戏台与多视角 3DGS 重建。",
-    featuredLine: "一平方米的天气 · 折山叠海 · 纸上风潮 360° · 溪山候气 · 秦影亮子",
   },
   {
     id: "games",
@@ -72,7 +72,7 @@ export const SITE_PROFILE: ChronologySiteConfig = {
   portrait: "/portfolio-2026/meta/portrait.webp",
   bio: "北京电影学院在读博士、青年学者、动画导演与技术美术创作者。聚焦人工智能时代的实验影像、三维大场景空间重建、虚拟现实沉浸叙事与独立游戏开发。作品多次入选第十六届北京国际电影节、第十四届全国美展、首届中国数字艺术大展及首届 CCF 计算艺术大展等国家级展览。",
   statement:
-    "在生成式模型高速迭代的当下，创作的锚点正从「单帧奇观」转向「空间秩序、物理因果与可交互的造物」。本馆按实验性作品、影视动画、沉浸与三维空间、游戏及商业造物五卷编目，完整呈现在 2025–2027 年间跨越影像、空间与游戏引擎的核心创作。",
+    "在生成式模型高速迭代的当下，创作的锚点正从「单帧奇观」转向「空间秩序、物理因果与可交互的造物」。本馆按沉浸与三维空间、实验性作品、影视动画、游戏及商业造物五卷编目，完整呈现在 2025–2027 年间跨越空间、影像与游戏引擎的核心创作。",
   honorsBanner: [
     "第十六届北京国际电影节 · 无界∞沉浸单元",
     "第十四届全国美术作品展览",

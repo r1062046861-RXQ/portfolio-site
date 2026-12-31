@@ -1,9 +1,523 @@
 import type { WorkEntry } from "./schema";
 
 export const WORKS_2026: WorkEntry[] = [
-  // ===================== 卷 I · 实验性作品（实验影像 · 实验艺术）(01–08) =====================
+  // ===================== 卷 I · 沉浸与三维空间（VR / XR / 三维场景 / 交互空间）(01–12) =====================
   {
     index: "01",
+    slug: "one-sqm-weather-vr",
+    volume: "spatial",
+    title: "一平方米的天气",
+    enTitle: "One Square Meter of Weather",
+    subtitle: "PICO / Quest 3 双端 VR 水粉纸艺微缩叙事剧场（V1.0.3）",
+    sealChar: "晴",
+    date: "2026.12",
+    role: "独立创作 / 美术、Blender 与 Unity 6 VR 开发 · 任玄奇",
+    medium: "Unity 6 URP · OpenXR · PICO / Quest 3 双端实机",
+    badge: "VR 微缩剧场旗舰 · v01→V1.0.3",
+    highlights: [
+      "历经 v01 至 V1.0.3 逾 40 轮迭代：40.5 万面 Blender 剧场基准 + V43 零穿模修复",
+      "定制手绘棉纸折纸双手、前缘古铜手摇轮与天气拉绳，配自研 32³ 暖蜜糖水粉 3D LUT",
+    ],
+    summary:
+      "伸出折纸双手摇动古铜转轮、拉动悬吊云朵的细绳，在一座一平方米大小的水粉剪纸微缩小镇里，亲手为雨夜缝补一场暖阳。",
+    concept:
+      "灵感源自「桌面微缩木偶剧场」与东方绘本温度。观者坐于深普鲁士蓝水粉星空下的古铜圆台前，既可俯瞰整座依山拾级而上的湿石板小镇，又可操控天气吊杆与暖光窗火，在双尺度凝视间陪伴小满与小夏度过雨夜。",
+    pipeline:
+      "从 2D 水粉母本经 Blender v16–v24 建模定型、Unity HDRP 光学标杆确立、迁移至独立头显 VR URP 管线、修复 41 处后缘穿模网格及定制 32³ 3D LUT 调色，最终完成双端 VR 实机打包发布。",
+    specs: [
+      { label: "头显平台", value: "PICO OS 6 / Meta Quest 3 双端独立一体机" },
+      { label: "引擎管线", value: "Blender v24/v25 + Unity 6 VR URP + 32³ 3D LUT" },
+      { label: "交互器物", value: "手绘棉纸折纸双手 · 古铜手摇轮 · 天气悬吊拉绳" },
+      { label: "动态呈现", value: "VR 第一视角演出预演四段循环 GIF" },
+    ],
+    media: {
+      hero: "/portfolio-2026/one-sqm-weather-vr/hero.webp",
+      stamp: "/portfolio-2026/one-sqm-weather-vr/stamp.webp",
+      secondary: "/portfolio-2026/one-sqm-weather-vr/secondary.webp",
+      secondaryCaption: "VR POV · 手绘棉纸折纸双手与手摇轮",
+      gif: "/portfolio-2026/one-sqm-weather-vr/reel.gif",
+      gifAspect: "landscape",
+      gallery: [
+        { src: "/portfolio-2026/one-sqm-weather-vr/plate-01.webp", caption: "《一平方米的天气》VR 实机剧场 2.5K 主视觉" },
+        { src: "/portfolio-2026/one-sqm-weather-vr/plate-02.webp", caption: "水粉星空与古铜底座微缩剧场全貌" },
+        { src: "/portfolio-2026/one-sqm-weather-vr/plate-03.webp", caption: "VR 第一视角 · 手绘棉纸折纸双手与古铜手摇轮" },
+        { src: "/portfolio-2026/one-sqm-weather-vr/plate-04.webp", caption: "微缩小镇广场 · 3D 定格泥塑双主角近景" },
+        { src: "/portfolio-2026/one-sqm-weather-vr/plate-05.webp", caption: "V1.0.3 终版 · 32³ 暖蜜糖水粉 3D LUT 实机验收" },
+      ],
+    },
+  },
+  {
+    index: "02",
+    slug: "shanhai-popup-book",
+    volume: "spatial",
+    title: "折山叠海，留灯待归",
+    enTitle: "Folded Mountains, Lit for Return",
+    subtitle: "山海立体志 · 先秦《山海经》实时交互三维数字纸雕立体书",
+    sealChar: "山",
+    date: "2026.12",
+    role: "独立主创 / 三维建模与实时引擎开发 · 任玄奇",
+    medium: "实时三维纸雕立体书 · v53r2 · 212.9 FPS 实测",
+    badge: "中美协传统文化 IP 数字艺术产品全案",
+    highlights: [
+      "严格考据先秦《山海经》提炼「不迷、不畏、不惑、不怒、不劳、善笑、不忘、已忧」八味心药",
+      "完成八页真三维翻折山海立体书与四灵兽建模，43/43 单元测试通过，RTX 4060 实测 212.9 FPS",
+    ],
+    summary:
+      "一册可在案头亲手翻折的真三维《山海经》纸雕立体书：招摇迷穀、青丘灌灌、不周星河与霍山朏朏随书页舒展而立体升起，佩之不迷，留灯待归。",
+    concept:
+      "不同于猎奇怪兽图鉴，《折山叠海，留灯待归》回到《山海经》最动人的情感慰藉功能——「佩之不迷、食之已忧」。作品将八座古山与四尊忠于原著的灵兽转译为可实时翻阅、悬停交互与光影呼吸的楮皮纸雕立体世界。",
+    pipeline:
+      "全链路覆盖先秦典籍考据、四灵兽忠于原著三视图、Blender 终版纸雕几何与楮皮生纸贴图、高帧率实时翻页物理引擎（v53r2 均值 212.9 FPS）及独立可执行发行版打包。",
+    specs: [
+      { label: "版本与性能", value: "v53r2 终审版 · 43/43 单元测试 · 1080p 均值 212.9 FPS" },
+      { label: "典籍架构", value: "《山海经》八味心药 · 八页真三维立体书 · 四尊原创灵兽" },
+      { label: "三维工艺", value: "Blender 楮皮纸雕拓扑 + 实时灯火光影交互" },
+      { label: "动态呈现", value: "1080p 交互功能实机演示片四段循环 GIF" },
+    ],
+    media: {
+      hero: "/portfolio-2026/shanhai-popup-book/hero.webp",
+      stamp: "/portfolio-2026/shanhai-popup-book/stamp.webp",
+      secondary: "/portfolio-2026/shanhai-popup-book/secondary.webp",
+      secondaryCaption: "BEASTS · 四灵兽忠于原著三视图定稿",
+      gif: "/portfolio-2026/shanhai-popup-book/reel.gif",
+      gifAspect: "landscape",
+      gallery: [
+        { src: "/portfolio-2026/shanhai-popup-book/plate-01.webp", caption: "《折山叠海，留灯待归》主视觉海报（山海立体志）" },
+        { src: "/portfolio-2026/shanhai-popup-book/plate-02.webp", caption: "八味心药 · 八页真三维《山海经》立体书全景展板" },
+        { src: "/portfolio-2026/shanhai-popup-book/plate-03.webp", caption: "v53r2 实机运行截屏（RTX 4060 均值 212.9 FPS）" },
+        { src: "/portfolio-2026/shanhai-popup-book/plate-04.webp", caption: "忠于原著四灵兽（猼訑/灌灌/幽鴳/朏朏）三视图定稿" },
+        { src: "/portfolio-2026/shanhai-popup-book/plate-05.webp", caption: "不周之山 · 天倾星河 4K 原创场景母版" },
+      ],
+    },
+  },
+  {
+    index: "03",
+    slug: "astra-ring-360",
+    volume: "spatial",
+    title: "纸上风潮 · 360°",
+    enTitle: "Astra Ring 360° World",
+    subtitle: "360° 连续环形微缩纸艺大空间整体重建与光场烘焙工程",
+    sealChar: "环",
+    date: "2026.12",
+    role: "空间架构、三维与 Shader 研发 · 任玄奇",
+    medium: "Unity 6 VR/PC · 360° 连续环形大空间 · 立体书着色器",
+    badge: "360° 超大尺度实时微缩世界",
+    highlights: [
+      "打破单面舞台限制，整体构建 360° 闭环连续的雨镇钟楼、钟表桥屋、矿山萤光与日晷广场",
+      "集成 32 组独立建筑三视图参数化建模、自定义立体书着色器与 Unity 6 五分钟实景漫游",
+    ],
+    summary:
+      "从单面箱庭跃升为环绕观者的 360° 连续微缩世界——运河码头、织云琴桥与矿山萤火在纸艺光场中首尾贯通，步移景异。",
+    concept:
+      "作为《一平方米的天气》宇宙的宏大空间延展，《纸上风潮》彻底移除「第四堵墙」，让观者立于环形微缩小镇中央。无论转向 0° 雨镇钟楼、292.5° 钟门星盘还是 315° 日晷广场，建筑群落、水道反光与天顶胡桃木桁架皆构成无死角的连续戏剧景观。",
+    pipeline:
+      "先输出全环 16 方位高精环视概念母版与 32 组单体三视图，再于 Blender & Unity 6 中完成 360° 参数化大场景装配、多轮光场烘焙与矿山萤光/蓝雨灯田实机 360° 环视验收。",
+    specs: [
+      { label: "空间形态", value: "360° 全环无缝闭合微缩剧场大空间" },
+      { label: "场景分区", value: "雨镇钟楼 · 钟表桥屋 · 织云琴桥 · 矿山萤光 · 日晷广场" },
+      { label: "核心工程", value: "32 组单体建筑建模 + 立体书着色器 + Unity 6 光场烘焙" },
+      { label: "动态呈现", value: "矿山萤光 360° 实机环视循环 GIF" },
+    ],
+    media: {
+      hero: "/portfolio-2026/astra-ring-360/hero.webp",
+      stamp: "/portfolio-2026/astra-ring-360/stamp.webp",
+      secondary: "/portfolio-2026/astra-ring-360/secondary.webp",
+      secondaryCaption: "292.5° · 钟门与天文星盘环视节点",
+      gif: "/portfolio-2026/astra-ring-360/reel.gif",
+      gifAspect: "landscape",
+      gallery: [
+        { src: "/portfolio-2026/astra-ring-360/plate-01.webp", caption: "000° 环视节点 · 雨镇钟楼与纸艺穹顶" },
+        { src: "/portfolio-2026/astra-ring-360/plate-02.webp", caption: "292.5° 环视节点 · 钟门与天文星盘" },
+        { src: "/portfolio-2026/astra-ring-360/plate-03.webp", caption: "315° 环视节点 · 日晷广场与水彩光场" },
+        { src: "/portfolio-2026/astra-ring-360/plate-04.webp", caption: "钟表桥屋与运河水道实景光场渲染" },
+        { src: "/portfolio-2026/astra-ring-360/plate-05.webp", caption: "360° 环形连续微缩小镇全景展开图" },
+      ],
+    },
+  },
+  {
+    index: "04",
+    slug: "xishan-houqi",
+    volume: "spatial",
+    title: "溪山候气",
+    enTitle: "Vitality of Streams & Mountains",
+    subtitle: "北宋范宽《溪山行旅图》真三维太行地质重建与活态水墨",
+    sealChar: "候",
+    date: "2026.11",
+    role: "三维工程与着色器主创 · 任玄奇",
+    medium: "Blender 5.2 (EEVEE) · 4K 真三维 · 5 套水墨体系",
+    badge: "三阶段真三维大场景旗舰工程",
+    highlights: [
+      "严格基于台北故宫原卷在 Blender 5.2 重建可自由漫游的太行地质山水",
+      "零后期原生构建宋绢设色、生宣五墨、米氏云山等 5 套水墨体系与 24 项动态演出",
+    ],
+    summary:
+      "让千年绢本立轴在真三维空间中呼吸起来：完整重建主峰雨点皴岩体、溪桥骡队与飞瀑云岚，并在纯原生着色器中实现五种古典水墨流派切换与二十四候活态动态。",
+    concept:
+      "传统古画数字化往往止步于 2.5D 图层拉片。《溪山候气》反向深入地质结构与笔墨光学本身，在真实三维空间中再造范宽的「三远」构图，使山雾平流、松林山风、瀑布垂落与冬雪覆峰全部源于真实的几何与光照物理。",
+    pipeline:
+      "分 Stage A（Pass 8.8 真三维太行地质建模与 19 组古建行旅装配）、Stage B（5 套零合成节点原生 EEVEE 水墨 Look-Dev）、Stage C（24 项零外部脚本原生三维动态演出）三阶段独立封存。",
+    specs: [
+      { label: "三维引擎", value: "Blender 5.2 · BLENDER_EEVEE（零后期合成）" },
+      { label: "材质体系", value: "宋绢设色 / 生宣五墨 / 米氏湿墨等 5 套节点体系" },
+      { label: "动态演出", value: "24 项原生候气动态（山风、云岚、飞瀑、积雪、行旅）" },
+      { label: "动态呈现", value: "D24 候气总合成竖幅立轴循环 GIF" },
+    ],
+    media: {
+      hero: "/portfolio-2026/xishan-houqi/hero.webp",
+      stamp: "/portfolio-2026/xishan-houqi/stamp.webp",
+      secondary: "/portfolio-2026/xishan-houqi/secondary.webp",
+      secondaryCaption: "STAGE B1 · 宋绢设色真三维渲染",
+      gif: "/portfolio-2026/xishan-houqi/reel.gif",
+      gifAspect: "portrait",
+      gallery: [
+        { src: "/portfolio-2026/xishan-houqi/plate-01.webp", caption: "五套原生 Blender 三维水墨体系总览（Stage B）" },
+        { src: "/portfolio-2026/xishan-houqi/plate-02.webp", caption: "B1 宋绢设色精修 4K 真三维渲染" },
+        { src: "/portfolio-2026/xishan-houqi/plate-03.webp", caption: "B2 纯水墨生宣五墨 4K 真三维渲染" },
+        { src: "/portfolio-2026/xishan-houqi/plate-04.webp", caption: "北宋范宽原卷 vs 真三维太行地质重建对照" },
+        { src: "/portfolio-2026/xishan-houqi/plate-05.webp", caption: "三维水墨着色节点与镜头审校板" },
+      ],
+    },
+  },
+  {
+    index: "05",
+    slug: "qinying-shadowplay",
+    volume: "spatial",
+    title: "秦影亮子",
+    enTitle: "Qin Shadowplay Stage",
+    subtitle: "国家级非遗华县皮影 × 碗碗腔双视角实时光学音画装置",
+    sealChar: "影",
+    date: "2026.12",
+    role: "视觉、光学引擎与 Blender 3D 开发 · 任玄奇",
+    medium: "双视角实时光学引擎 · Blender 5.2 (26,192 tris) · 四总线戏曲音频",
+    badge: "台前亮子 ⇄ 幕后真 3D 戏台双视角装置",
+    highlights: [
+      "视角 A 满屏白绢亮子：60 件精镂秦川牛皮分体精灵 + Z 轴离幕非均匀光学半影，112 秒一镜到底《东郭救狼》",
+      "视角 C 台前幕后：Blender 5.2 真三维关中微缩体素戏台 + 后台「五人忙」活体乐手与 11 位观众联动",
+    ],
+    summary:
+      "一幕白绢隔开台前幕后：前台是刀刻锐利与离幕柔焦交织的百年华县皮影大戏，一键切入后台则是油灯摇曳、碗碗腔五人忙与三签操偶的真三维微缩戏台。",
+    concept:
+      "真正打动人的皮影魅力不止于平面剪影，更在于「贴幕实、离幕虚」的物理光学半影与后台五人忙的烟火节奏。《秦影亮子》以双视角实时引擎同时还原这两种维度，并支持琉璃透彩与古韵墨影自由切换。",
+    pipeline:
+      "纯离线单文件内联 60 件无损 RGBA 牛皮精灵、22 段原生态戏曲唱念、零相移 STFT 5 轨民乐自动闪避音频总线与 26,192 三角面 Three.js 真三维关中戏台。",
+    specs: [
+      { label: "双视角引擎", value: "视角 A（满屏光学亮子）⇄ 视角 C（真 3D 关中微缩戏台）" },
+      { label: "光学与三维", value: "三级离幕非均匀半影 · Blender 5.2 26,192 面 GLB" },
+      { label: "戏曲声景", value: "四总线无削波引擎 · 22 段原速唱念 · 开口让板 -17dB" },
+      { label: "动态呈现", value: "台前幕后双视角实时演艺循环 GIF" },
+    ],
+    media: {
+      hero: "/portfolio-2026/qinying-shadowplay/hero.webp",
+      stamp: "/portfolio-2026/qinying-shadowplay/stamp.webp",
+      secondary: "/portfolio-2026/qinying-shadowplay/secondary.webp",
+      secondaryCaption: "VIEW C · 真三维关中微缩体素戏台",
+      gif: "/portfolio-2026/qinying-shadowplay/reel.gif",
+      gifAspect: "landscape",
+      gallery: [
+        { src: "/portfolio-2026/qinying-shadowplay/plate-01.webp", caption: "视角 A · 满屏白绢亮子《东郭救狼》实时光学投影" },
+        { src: "/portfolio-2026/qinying-shadowplay/plate-02.webp", caption: "分部位非均匀光学半影与 Z 轴离幕虚实控制" },
+        { src: "/portfolio-2026/qinying-shadowplay/plate-03.webp", caption: "视角 C · Blender 5.2 26,192 面真三维关中体素戏台" },
+        { src: "/portfolio-2026/qinying-shadowplay/plate-04.webp", caption: "后台「碗碗腔五人忙」全声部伴奏与活体体素观众" },
+        { src: "/portfolio-2026/qinying-shadowplay/plate-05.webp", caption: "台前幕后光学剖面沙盘结构标定档案" },
+      ],
+    },
+  },
+  {
+    index: "06",
+    slug: "seal-of-beijing-axis",
+    volume: "spatial",
+    title: "印落京华",
+    enTitle: "Seals of the Central Axis",
+    subtitle: "北京中轴线「六面六景」实时离轴三维传送门艺术",
+    sealChar: "印",
+    date: "2026.11",
+    role: "创意总监 / Three.js 与 GLSL 开发 · 任玄奇",
+    medium: "Three.js 0.186 · WebGL2 自定义 GLSL · 原创五声配乐",
+    badge: "六面六景离轴三维空间传送门",
+    highlights: [
+      "以传统木刻套色印章 × 宋刻宣纸美学，构筑六面立方体实时离轴三维传送门",
+      "一站囊括天坛、景山、万宁桥、先农坛、社稷坛、白塔六大地标与原创五声合成乐",
+    ],
+    summary:
+      "将一枚方寸朱印化作通往北京中轴线的六维空间窗口——旋转立方体或轻点印章，即可潜入六座历史地标的实时光影世界。",
+    concept:
+      "作品取「六印成方，印落京华」之意，把中轴线空间秩序转译为可把玩的立体方印。每一面印面既是木刻套色版画，又是基于离轴透视（Off-Axis Projection）的真三维视窗，移动视线时建筑深处随视角真实视差流动。",
+    pipeline:
+      "纯 Vanilla ES Modules + Three.js 0.186.1 + WebGL2 自定义 `onBeforeCompile` 着色与 HDR 离屏后处理，内置 WebAudio 五声音阶算法配乐并支持单文件离线 EXE 发布。",
+    specs: [
+      { label: "六大空间", value: "天坛 · 景山 · 万宁桥 · 先农坛 · 社稷坛 · 白塔" },
+      { label: "渲染技术", value: "WebGL2 离轴透视传送门 + HDR 离屏后处理" },
+      { label: "声景系统", value: "WebAudio 原创五声算法合成配乐" },
+      { label: "动态呈现", value: "实机交互与六景切换循环 GIF" },
+    ],
+    media: {
+      hero: "/portfolio-2026/seal-of-beijing-axis/hero.webp",
+      stamp: "/portfolio-2026/seal-of-beijing-axis/stamp.webp",
+      secondary: "/portfolio-2026/seal-of-beijing-axis/secondary.webp",
+      secondaryCaption: "SEAL 01 · 天坛套色三维视窗",
+      gif: "/portfolio-2026/seal-of-beijing-axis/reel.gif",
+      gifAspect: "landscape",
+      gallery: [
+        { src: "/portfolio-2026/seal-of-beijing-axis/plate-01.webp", caption: "《印落京华》六面六景空间立方体主视觉" },
+        { src: "/portfolio-2026/seal-of-beijing-axis/plate-02.webp", caption: "中轴印记 · 天坛三维木刻套色视窗" },
+        { src: "/portfolio-2026/seal-of-beijing-axis/plate-03.webp", caption: "中轴印记 · 景山万春亭视窗" },
+        { src: "/portfolio-2026/seal-of-beijing-axis/plate-04.webp", caption: "中轴印记 · 万宁桥水岸视窗" },
+        { src: "/portfolio-2026/seal-of-beijing-axis/plate-05.webp", caption: "中轴印记 · 妙应寺白塔视窗" },
+      ],
+    },
+  },
+  {
+    index: "07",
+    slug: "mare-erratum",
+    volume: "spatial",
+    title: "错海生态箱 · 化生仪",
+    enTitle: "Mare Erratum",
+    subtitle: "清宫《海错图》实时参数化海洋生物演化交互空间",
+    sealChar: "错",
+    date: "2026.11",
+    role: "创意与实时图形开发 · 任玄奇",
+    medium: "WebGL2 / GLSL · 参数化形态演化 · 生物声学",
+    badge: "未来物种 × 演化身体交互科学仪器",
+    highlights: [
+      "解构故宫清代《海错图》十二始祖谱系，程序化工笔实时渲染游弋奇美拉",
+      "集成 8-6-3 神经网络系统发育树、松烟墨海/清宫熟绢双画风与 WebAudio 声景",
+    ],
+    summary:
+      "一座漂浮于古典博物志与未来物种之间的思辨科学仪器：观者可在松烟墨海与熟绢画卷中亲手杂交演化《海错图》奇异生灵。",
+    concept:
+      "清代画家聂璜以传闻与实见绘就《海错图》，本身就是一部充满想象错漏（Erratum）的自然史。《错海生态箱》以算法延续这种「错的创造力」：令异纲海洋生物在实时物理场中牵丝盘旋、生成带有网状系统发育谱系的新种奇美拉。",
+    pipeline:
+      "基于 Three.js 自定义工笔/水墨 GLSL Shader 构建实时三维参数化形态引擎，接入神经网络特征推演、双模式宣绢视觉切换与实时 WebAudio 海洋生物声学合成。",
+    specs: [
+      { label: "文化母本", value: "清宫聂璜《海错图》十二始祖谱系" },
+      { label: "核心架构", value: "WebGL2 自定义 GLSL + 8-6-3 演化网络" },
+      { label: "视觉模式", value: "松烟墨海暗场 ⇄ 清宫熟绢亮场双模切换" },
+      { label: "动态呈现", value: "1080p 实机演化巡礼循环 GIF" },
+    ],
+    media: {
+      hero: "/portfolio-2026/mare-erratum/hero.webp",
+      stamp: "/portfolio-2026/mare-erratum/stamp.webp",
+      secondary: "/portfolio-2026/mare-erratum/secondary.webp",
+      secondaryCaption: "SPECIMEN · 故宫原卷 × 实时工笔对勘",
+      gif: "/portfolio-2026/mare-erratum/reel.gif",
+      gifAspect: "landscape",
+      gallery: [
+        { src: "/portfolio-2026/mare-erratum/plate-01.webp", caption: "《错海生态箱》松烟墨海 16:9 横版主视觉" },
+        { src: "/portfolio-2026/mare-erratum/plate-02.webp", caption: "故宫《海错图》原卷 × 程序化工笔活态对勘" },
+        { src: "/portfolio-2026/mare-erratum/plate-03.webp", caption: "异纲牵丝盘旋与奇美拉实时形态演化" },
+        { src: "/portfolio-2026/mare-erratum/plate-04.webp", caption: "网状系统发育树与神经网络标本展签" },
+        { src: "/portfolio-2026/mare-erratum/plate-05.webp", caption: "清宫熟绢模式 · 跨时空群落实时游弋" },
+      ],
+    },
+  },
+  {
+    index: "08",
+    slug: "timber-box-mortise",
+    volume: "spatial",
+    title: "营造暗匣",
+    enTitle: "The Timber Box",
+    subtitle: "宋明大木榫卯真布尔三维机关 × 五幕互动叙事空间",
+    sealChar: "匣",
+    date: "2026.12",
+    role: "三维建模、机关架构与 WebGL 开发 · 任玄奇",
+    medium: "Blender 1:32 参数化真布尔 · 离线 Three.js · 5 幕 24 节点",
+    badge: "中国传统木构营造技艺三维交互机关",
+    highlights: [
+      "外匣取明清穿带、燕尾、走马销与楔钉榫，内阁依宋《营造法式》构建五铺作斗栱",
+      "Blender 1:32 真挖卯口空腔与 PBR 实木材质，离线 WebGL 支持 360° 拆解与一键爆炸视图",
+    ],
+    summary:
+      "一具藏有宋代斗尖屋架的 1:32 实木机关匣：亲手拨动走马销与楔钉榫层层解构，在五幕 24 个叙事节点中读懂三代匠人守阁往事。",
+    concept:
+      "以人类非物质文化遗产「中国传统木结构建筑营造技艺」为内核，《营造暗匣》拒绝贴图伪装，在真三维里为每一根梁枋、斗栱与销钉挖出真实卯口，让拆装解谜动作本身成为学习古典木构力学的直观路径。",
+    pipeline:
+      "Blender 参数化真布尔建模 + PBR 实木微距贴图 + 离线 Three.js 实时渲染与镜头运镜状态机，配套 12 件号件图鉴、12 条非遗线索及自动化状态机连通性校验。",
+    specs: [
+      { label: "木构体系", value: "明清小木作外匣 × 宋《营造法式》五铺作斗栱内阁" },
+      { label: "交互规模", value: "5 幕 24 节点 · 12 件号件 · 12 条线索 · 4 大结局" },
+      { label: "三维精度", value: "1:32 比例 · 真布尔挖卯口与内部空腔" },
+      { label: "部署架构", value: "100% 离线 WebGL · 支持 360° 环视与一键爆炸视图" },
+    ],
+    media: {
+      hero: "/portfolio-2026/timber-box-mortise/hero.webp",
+      stamp: "/portfolio-2026/timber-box-mortise/stamp.webp",
+      secondary: "/portfolio-2026/timber-box-mortise/secondary.webp",
+      secondaryCaption: "CODEX · 宋式斗栱与榫卯爆炸拆解图",
+      gallery: [
+        { src: "/portfolio-2026/timber-box-mortise/plate-01.webp", caption: "《营造暗匣》1:32 宋明大木榫卯真布尔三维主视觉" },
+        { src: "/portfolio-2026/timber-box-mortise/plate-02.webp", caption: "宋《营造法式》五铺作斗栱与穿带燕尾爆炸拆解图鉴" },
+      ],
+    },
+  },
+  {
+    index: "09",
+    slug: "terrarium-dome",
+    volume: "spatial",
+    title: "悬穹生态匣",
+    enTitle: "Terrarium Dome",
+    subtitle: "从白垩纪到石壁之龙 · 3,000㎡ 异形三屏沉浸空间提案",
+    sealChar: "穹",
+    date: "2026.12",
+    role: "总导演与三屏视觉技术 · 任玄奇 ｜ 生物顾问 · 常睿",
+    medium: "99m×20m 1:5 三波浪弧幕 · 10692×2160 · 五幕 16 镜",
+    badge: "巨型异形三屏沉浸场馆空间概念",
+    highlights: [
+      "将 3,000㎡ 异形三屏场馆转化为活体自然史微缩玻璃生态观测装置",
+      "规划三叠纪至洞穴火光五幕 16 镜 1:5 超宽幅扁平共时海陆空奇观",
+    ],
+    summary:
+      "跳出传统恐龙纪录片单线叙事，以「悬穹生态匣」将 99 米三波浪巨幕化为透明地质标本群，让三叠纪微光、白垩纪万类竞逐与人类石壁火光在同一穹顶下交汇。",
+    concept:
+      "面对 10692×2160 的 1:5 极端异形弧幕比例，作品将屏幕天然分割为错落悬浮的生态观察匣：观者仰首可见顶箱恐龙哈雾与天窗飞鸟，平视则尽览海陆空共时演化的深时剧场。",
+    pipeline:
+      "完成五幕空间沉浸故事线、16 镜完整分镜视觉母版、5 张高精度分幕展板与提案书编撰。",
+    specs: [
+      { label: "主屏规格", value: "99m × 20m 对称三波浪弧幕（10692 × 2160）" },
+      { label: "叙事架构", value: "五幕 16 镜 · 5 分钟沉浸三屏影像方案" },
+      { label: "主创分工", value: "任玄奇（总导演与三屏视觉）/ 常睿（生物历史顾问）" },
+      { label: "归档状态", value: "2026.12 完整提案与 16 镜分镜成图归档" },
+    ],
+    media: {
+      hero: "/portfolio-2026/terrarium-dome/hero.webp",
+      stamp: "/portfolio-2026/terrarium-dome/stamp.webp",
+      secondary: "/portfolio-2026/terrarium-dome/secondary.webp",
+      secondaryCaption: "ACT V · 石壁之龙火光重塑",
+      gallery: [
+        { src: "/portfolio-2026/terrarium-dome/plate-01.webp", caption: "第一幕 · 三叠纪：暗场微光破土（1:5 弧幕）" },
+        { src: "/portfolio-2026/terrarium-dome/plate-02.webp", caption: "第二幕 · 侏罗纪：巨林深潜与生态扩容" },
+        { src: "/portfolio-2026/terrarium-dome/plate-03.webp", caption: "第三幕 · 白垩纪：海陆空扁平共时万类竞逐" },
+        { src: "/portfolio-2026/terrarium-dome/plate-04.webp", caption: "第四幕 · 大灭绝：骤寂与生态匣封存" },
+        { src: "/portfolio-2026/terrarium-dome/plate-05.webp", caption: "第五幕 · 石壁之龙：火光重塑文明图腾" },
+      ],
+    },
+  },
+  {
+    index: "10",
+    slug: "pvz-vr-diorama",
+    volume: "spatial",
+    title: "PvZ VR 桌面沙盘",
+    enTitle: "PvZ MR Diorama",
+    subtitle: "Meta Quest 3 真彩 MR「破屏拉出 2D→3D」空间交互实验",
+    sealChar: "弈",
+    date: "2026.12",
+    role: "XR 交互设计与 Unity 6 开发 · 任玄奇",
+    medium: "Unity 6 · OpenXR · XR Hands · Meta Quest 3 MR",
+    badge: "破屏混合现实空间交互实验",
+    highlights: [
+      "首创「松手即成平面、裸手抓拉即破屏立体化」的 2D⇄3D 空间折叠交互",
+      "基于 Unity 6 URP + Meta OpenXR 真彩透视，把经典平面草坪直接拉出至真实书桌",
+    ],
+    summary:
+      "用双手直接捏住虚拟屏幕里的 2D 草坪，向真实书桌一拉——纸片般的植物与僵尸瞬间沿着空间纵深立起，变成可俯身细看的真彩 MR 微缩沙盘。",
+    concept:
+      "思考混合现实（MR）究竟如何超越「把平面窗口贴在空中」。本项目借大众最熟悉的 2D 塔防图式做空间实验，利用手势追踪将二维屏幕与三维实体桌面的边界具身化、弹性化。",
+    pipeline:
+      "采用 Unity 6 + URP 17.3 + OpenXR 1.19 + XR Hands + AR Foundation + Blender 5.2 构建，兼顾 Quest 3 真彩透视实机运行与 PC 书房验证双端。",
+    specs: [
+      { label: "开发栈", value: "Unity 6 + URP 17.3 + OpenXR + XR Hands" },
+      { label: "核心交互", value: "真彩透视 MR + 裸手 2D→3D 破屏拉出" },
+      { label: "目标设备", value: "Meta Quest 3 独立一体机 / PC 书房模式" },
+      { label: "三维管线", value: "Blender 5.2 立体景深层叠与实景校光" },
+    ],
+    media: {
+      hero: "/portfolio-2026/pvz-vr-diorama/hero.webp",
+      stamp: "/portfolio-2026/pvz-vr-diorama/stamp.webp",
+      secondary: "/portfolio-2026/pvz-vr-diorama/secondary.webp",
+      secondaryCaption: "STAGE 01 · 裸手破屏拉出 3D 草坪",
+      gallery: [
+        { src: "/portfolio-2026/pvz-vr-diorama/plate-01.webp", caption: "Unity 6 + Quest 3 真彩 MR 书房微缩沙盘实拍" },
+        { src: "/portfolio-2026/pvz-vr-diorama/plate-02.webp", caption: "破屏交互态 01 · 桌面 2D 经典屏幕" },
+        { src: "/portfolio-2026/pvz-vr-diorama/plate-03.webp", caption: "破屏交互态 02 · 裸手抓拉破屏展开 3D 草坪" },
+        { src: "/portfolio-2026/pvz-vr-diorama/plate-04.webp", caption: "侧向 68° 真 2.5D 立体深度层叠验证" },
+      ],
+    },
+  },
+  {
+    index: "11",
+    slug: "dreamcore-classroom",
+    volume: "spatial",
+    title: "梦核教室 · 单图三维重建",
+    enTitle: "Dreamcore Classroom 3D",
+    subtitle: "AI 驱动 Blender 5.2 单图场景几何还原与物理重打光",
+    sealChar: "境",
+    date: "2026.08",
+    role: "技术美术与管线研发 · 任玄奇",
+    medium: "Blender 5.2 Cycles · 47 轮迭代 · WebGL 互动版",
+    badge: "AI 辅助三维重建方法论代表作",
+    highlights: [
+      "仅凭单张参考静帧，以 Agent + BlenderMCP 完成 47 轮全场景几何与材质还原",
+      "同步产出 36 页系统技术报告、Cycles 终稿渲染与浏览器 WebGL 互动校准版",
+    ],
+    summary:
+      "验证「人工智能调用专业三维软件」的极致边界：从一张平面梦核教室图像出发，逆推相机焦距、空间透视、窗外植被与真实光传输。",
+    concept:
+      "针对生成式 AI 难以精确控制三维拓扑与可编辑资产的痛点，本项目以一间充满千禧记忆的教室为样本，探索「线稿门禁 + 深度图双门验证 + 离线 Cycles 与实时 Web 对照」的可复现人机协同三维重建范式。",
+    pipeline:
+      "由白模 Stage 01 相机匹配起步，经 v001–v047 持续精修几何结构、程序化黑板/课桌磨损材质、分层天光与程序植被，形成可迁移工程与 CCAC 2026 论文支撑实证。",
+    specs: [
+      { label: "迭代版本", value: "v001 → v047 共 47 轮闭环审片" },
+      { label: "渲染双端", value: "Blender 5.2 Cycles 离线终稿 + WebGL 互动版" },
+      { label: "文档沉淀", value: "36 页 A4 完整技术报告（18 图 9 表）" },
+      { label: "验证体系", value: "参考图 / 线稿 / 深度三向定量门禁" },
+    ],
+    media: {
+      hero: "/portfolio-2026/dreamcore-classroom/hero.webp",
+      stamp: "/portfolio-2026/dreamcore-classroom/stamp.webp",
+      secondary: "/portfolio-2026/dreamcore-classroom/secondary.webp",
+      secondaryCaption: "COMPARE · 单张参考图 vs Cycles 重建",
+      gallery: [
+        { src: "/portfolio-2026/dreamcore-classroom/plate-01.webp", caption: "Blender 5.2 Cycles 终稿渲染（v047）" },
+        { src: "/portfolio-2026/dreamcore-classroom/plate-02.webp", caption: "单张参考图 vs 三维重建 Cycles 渲染对照" },
+        { src: "/portfolio-2026/dreamcore-classroom/plate-03.webp", caption: "离线 Cycles 与 WebGL 实时互动版视觉校准" },
+        { src: "/portfolio-2026/dreamcore-classroom/plate-04.webp", caption: "Stage 01 白模相机匹配与几何结构阶段" },
+      ],
+    },
+  },
+  {
+    index: "12",
+    slug: "gaussian-spatial-world",
+    volume: "spatial",
+    title: "几何权威 3DGS 空间重建",
+    enTitle: "Geometric-Authority 3DGS",
+    subtitle: "40 视角多机位三维高斯泼溅空间重建与 VR 漫游",
+    sealChar: "景",
+    date: "2026.11",
+    role: "研究与工程实现 · 任玄奇",
+    medium: "3D Gaussian Splatting · 40 视角阵列 · Unity VR",
+    badge: "学术研究支撑工程 · Phase 38",
+    highlights: [
+      "建立「几何权威优先」的 40 视角（5×8 阵列）AI 纪实写实多视角合成规范",
+      "完成高精度 3DGS 点云重建并成功部署至 Unity VR 实时漫游环境",
+    ],
+    summary:
+      "直面生成式三维重建中的几何漂移与多视角冲突，通过先验空间几何锁定 40 个标准采集机位，打造可步入的写实三维高斯泼溅空间。",
+    concept:
+      "本项目同时构成《从单帧逼真到空间关系》一文的核心技术实验：在自由生成与刚性几何约束之间建立可控桥梁，使生成图像真正具备跨视角空间一致性与可漫游的物理临场感。",
+    pipeline:
+      "历经 38 个阶段工程迭代与完整失败谱系留档，涵盖多视角合成阵列校准、高斯泼溅训练收敛、伪影剔除及 Unity VR 工程实时渲染验证。",
+    specs: [
+      { label: "采集阵列", value: "5 × 8 共 40 视角几何锁定全景机位" },
+      { label: "空间技术", value: "3D Gaussian Splatting + Unity VR" },
+      { label: "工程跨度", value: "Phase 01–38 完整证据索引与冻结归档" },
+      { label: "学术关联", value: "同济大学文化元宇宙大会宣读论文实验底座" },
+    ],
+    media: {
+      hero: "/portfolio-2026/gaussian-spatial-world/hero.webp",
+      stamp: "/portfolio-2026/gaussian-spatial-world/stamp.webp",
+      secondary: "/portfolio-2026/gaussian-spatial-world/secondary.webp",
+      secondaryCaption: "ARRAY 5×8 · 40 视角多机位采集总览",
+      gallery: [
+        { src: "/portfolio-2026/gaussian-spatial-world/plate-01.webp", caption: "几何权威 3DGS 空间重建成品视点 01" },
+        { src: "/portfolio-2026/gaussian-spatial-world/plate-02.webp", caption: "几何权威 3DGS 空间重建成品视点 02" },
+        { src: "/portfolio-2026/gaussian-spatial-world/plate-03.webp", caption: "几何权威 3DGS 空间重建成品视点 03" },
+        { src: "/portfolio-2026/gaussian-spatial-world/plate-04.webp", caption: "40 视角多机位全景采集阵列总览（5×8）" },
+      ],
+    },
+  },
+
+  // ===================== 卷 II · 实验性作品（实验影像 · 实验艺术）(13–20) =====================
+  {
+    index: "13",
     slug: "millennium-phantom",
     volume: "experimental",
     title: "千禧幻像合成器",
@@ -47,7 +561,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "02",
+    index: "14",
     slug: "temporary-dwelling",
     volume: "experimental",
     title: "暂住于此",
@@ -91,7 +605,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "03",
+    index: "15",
     slug: "please-stand",
     volume: "experimental",
     title: "请站好",
@@ -135,7 +649,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "04",
+    index: "16",
     slug: "daydream-not-here",
     volume: "experimental",
     title: "白日梦不在这里",
@@ -179,7 +693,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "05",
+    index: "17",
     slug: "one-frame",
     volume: "experimental",
     title: "一帧",
@@ -222,7 +736,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "06",
+    index: "18",
     slug: "extra-time",
     volume: "experimental",
     title: "加试",
@@ -266,7 +780,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "07",
+    index: "19",
     slug: "civilization-tiltshift",
     volume: "experimental",
     title: "文明",
@@ -309,7 +823,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "08",
+    index: "20",
     slug: "no-applause",
     volume: "experimental",
     title: "请勿鼓掌",
@@ -352,9 +866,9 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
 
-  // ===================== 卷 II · 影视动画（传统叙事影视与动画）(09–14) =====================
+  // ===================== 卷 III · 影视动画（传统叙事影视与动画）(21–26) =====================
   {
-    index: "09",
+    index: "21",
     slug: "bridge-of-magpies",
     volume: "cinema",
     title: "桥渡牵牛织女星",
@@ -399,7 +913,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "10",
+    index: "22",
     slug: "diamond-millennia",
     volume: "cinema",
     title: "菱境千年",
@@ -443,7 +957,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "11",
+    index: "23",
     slug: "your-turn-felt",
     volume: "cinema",
     title: "轮到你了",
@@ -487,7 +1001,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "12",
+    index: "24",
     slug: "golden-millet-dream",
     volume: "cinema",
     title: "黄粱一梦",
@@ -530,7 +1044,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "13",
+    index: "25",
     slug: "clay-dog-spring",
     volume: "cinema",
     title: "泥狗子吹响的春天",
@@ -573,7 +1087,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "14",
+    index: "26",
     slug: "sculpting-cell-death",
     volume: "cinema",
     title: "雕刻：如果没有细胞死亡",
@@ -613,520 +1127,6 @@ export const WORKS_2026: WorkEntry[] = [
         { src: "/portfolio-2026/sculpting-cell-death/plate-03.webp", caption: "4K 视觉静帧 04" },
         { src: "/portfolio-2026/sculpting-cell-death/plate-04.webp", caption: "4K 视觉静帧 07" },
         { src: "/portfolio-2026/sculpting-cell-death/plate-05.webp", caption: "4K 视觉静帧 09" },
-      ],
-    },
-  },
-
-  // ===================== 卷 III · 沉浸与三维空间（VR / 3D / 交互空间）(15–26) =====================
-  {
-    index: "15",
-    slug: "one-sqm-weather-vr",
-    volume: "spatial",
-    title: "一平方米的天气",
-    enTitle: "One Square Meter of Weather",
-    subtitle: "PICO / Quest 3 双端 VR 水粉纸艺微缩叙事剧场（V1.0.3）",
-    sealChar: "晴",
-    date: "2026.12",
-    role: "独立创作 / 美术、Blender 与 Unity 6 VR 开发 · 任玄奇",
-    medium: "Unity 6 URP · OpenXR · PICO / Quest 3 双端实机",
-    badge: "VR 微缩剧场旗舰 · v01→V1.0.3",
-    highlights: [
-      "历经 v01 至 V1.0.3 逾 40 轮迭代：40.5 万面 Blender 剧场基准 + V43 零穿模修复",
-      "定制手绘棉纸折纸双手、前缘古铜手摇轮与天气拉绳，配自研 32³ 暖蜜糖水粉 3D LUT",
-    ],
-    summary:
-      "伸出折纸双手摇动古铜转轮、拉动悬吊云朵的细绳，在一座一平方米大小的水粉剪纸微缩小镇里，亲手为雨夜缝补一场暖阳。",
-    concept:
-      "灵感源自「桌面微缩木偶剧场」与东方绘本温度。观者坐于深普鲁士蓝水粉星空下的古铜圆台前，既可俯瞰整座依山拾级而上的湿石板小镇，又可操控天气吊杆与暖光窗火，在双尺度凝视间陪伴小满与小夏度过雨夜。",
-    pipeline:
-      "从 2D 水粉母本经 Blender v16–v24 建模定型、Unity HDRP 光学标杆确立、迁移至独立头显 VR URP 管线、修复 41 处后缘穿模网格及定制 32³ 3D LUT 调色，最终完成双端 VR 实机打包发布。",
-    specs: [
-      { label: "头显平台", value: "PICO OS 6 / Meta Quest 3 双端独立一体机" },
-      { label: "引擎管线", value: "Blender v24/v25 + Unity 6 VR URP + 32³ 3D LUT" },
-      { label: "交互器物", value: "手绘棉纸折纸双手 · 古铜手摇轮 · 天气悬吊拉绳" },
-      { label: "动态呈现", value: "VR 第一视角演出预演四段循环 GIF" },
-    ],
-    media: {
-      hero: "/portfolio-2026/one-sqm-weather-vr/hero.webp",
-      stamp: "/portfolio-2026/one-sqm-weather-vr/stamp.webp",
-      secondary: "/portfolio-2026/one-sqm-weather-vr/secondary.webp",
-      secondaryCaption: "VR POV · 手绘棉纸折纸双手与手摇轮",
-      gif: "/portfolio-2026/one-sqm-weather-vr/reel.gif",
-      gifAspect: "landscape",
-      gallery: [
-        { src: "/portfolio-2026/one-sqm-weather-vr/plate-01.webp", caption: "《一平方米的天气》VR 实机剧场 2.5K 主视觉" },
-        { src: "/portfolio-2026/one-sqm-weather-vr/plate-02.webp", caption: "水粉星空与古铜底座微缩剧场全貌" },
-        { src: "/portfolio-2026/one-sqm-weather-vr/plate-03.webp", caption: "VR 第一视角 · 手绘棉纸折纸双手与古铜手摇轮" },
-        { src: "/portfolio-2026/one-sqm-weather-vr/plate-04.webp", caption: "微缩小镇广场 · 3D 定格泥塑双主角近景" },
-        { src: "/portfolio-2026/one-sqm-weather-vr/plate-05.webp", caption: "V1.0.3 终版 · 32³ 暖蜜糖水粉 3D LUT 实机验收" },
-      ],
-    },
-  },
-  {
-    index: "16",
-    slug: "shanhai-popup-book",
-    volume: "spatial",
-    title: "折山叠海，留灯待归",
-    enTitle: "Folded Mountains, Lit for Return",
-    subtitle: "山海立体志 · 先秦《山海经》实时交互三维数字纸雕立体书",
-    sealChar: "山",
-    date: "2026.12",
-    role: "独立主创 / 三维建模与实时引擎开发 · 任玄奇",
-    medium: "实时三维纸雕立体书 · v53r2 · 212.9 FPS 实测",
-    badge: "中美协传统文化 IP 数字艺术产品全案",
-    highlights: [
-      "严格考据先秦《山海经》提炼「不迷、不畏、不惑、不怒、不劳、善笑、不忘、已忧」八味心药",
-      "完成八页真三维翻折山海立体书与四灵兽建模，43/43 单元测试通过，RTX 4060 实测 212.9 FPS",
-    ],
-    summary:
-      "一册可在案头亲手翻折的真三维《山海经》纸雕立体书：招摇迷穀、青丘灌灌、不周星河与霍山朏朏随书页舒展而立体升起，佩之不迷，留灯待归。",
-    concept:
-      "不同于猎奇怪兽图鉴，《折山叠海，留灯待归》回到《山海经》最动人的情感慰藉功能——「佩之不迷、食之已忧」。作品将八座古山与四尊忠于原著的灵兽转译为可实时翻阅、悬停交互与光影呼吸的楮皮纸雕立体世界。",
-    pipeline:
-      "全链路覆盖先秦典籍考据、四灵兽忠于原著三视图、Blender 终版纸雕几何与楮皮生纸贴图、高帧率实时翻页物理引擎（v53r2 均值 212.9 FPS）及独立可执行发行版打包。",
-    specs: [
-      { label: "版本与性能", value: "v53r2 终审版 · 43/43 单元测试 · 1080p 均值 212.9 FPS" },
-      { label: "典籍架构", value: "《山海经》八味心药 · 八页真三维立体书 · 四尊原创灵兽" },
-      { label: "三维工艺", value: "Blender 楮皮纸雕拓扑 + 实时灯火光影交互" },
-      { label: "动态呈现", value: "1080p 交互功能实机演示片四段循环 GIF" },
-    ],
-    media: {
-      hero: "/portfolio-2026/shanhai-popup-book/hero.webp",
-      stamp: "/portfolio-2026/shanhai-popup-book/stamp.webp",
-      secondary: "/portfolio-2026/shanhai-popup-book/secondary.webp",
-      secondaryCaption: "BEASTS · 四灵兽忠于原著三视图定稿",
-      gif: "/portfolio-2026/shanhai-popup-book/reel.gif",
-      gifAspect: "landscape",
-      gallery: [
-        { src: "/portfolio-2026/shanhai-popup-book/plate-01.webp", caption: "《折山叠海，留灯待归》主视觉海报（山海立体志）" },
-        { src: "/portfolio-2026/shanhai-popup-book/plate-02.webp", caption: "八味心药 · 八页真三维《山海经》立体书全景展板" },
-        { src: "/portfolio-2026/shanhai-popup-book/plate-03.webp", caption: "v53r2 实机运行截屏（RTX 4060 均值 212.9 FPS）" },
-        { src: "/portfolio-2026/shanhai-popup-book/plate-04.webp", caption: "忠于原著四灵兽（猼訑/灌灌/幽鴳/朏朏）三视图定稿" },
-        { src: "/portfolio-2026/shanhai-popup-book/plate-05.webp", caption: "不周之山 · 天倾星河 4K 原创场景母版" },
-      ],
-    },
-  },
-  {
-    index: "17",
-    slug: "astra-ring-360",
-    volume: "spatial",
-    title: "纸上风潮 · 360°",
-    enTitle: "Astra Ring 360° World",
-    subtitle: "360° 连续环形微缩纸艺大空间整体重建与光场烘焙工程",
-    sealChar: "环",
-    date: "2026.12",
-    role: "空间架构、三维与 Shader 研发 · 任玄奇",
-    medium: "Unity 6 VR/PC · 360° 连续环形大空间 · 立体书着色器",
-    badge: "360° 超大尺度实时微缩世界",
-    highlights: [
-      "打破单面舞台限制，整体构建 360° 闭环连续的雨镇钟楼、钟表桥屋、矿山萤光与日晷广场",
-      "集成 32 组独立建筑三视图参数化建模、自定义立体书着色器与 Unity 6 五分钟实景漫游",
-    ],
-    summary:
-      "从单面箱庭跃升为环绕观者的 360° 连续微缩世界——运河码头、织云琴桥与矿山萤火在纸艺光场中首尾贯通，步移景异。",
-    concept:
-      "作为《一平方米的天气》宇宙的宏大空间延展，《纸上风潮》彻底移除「第四堵墙」，让观者立于环形微缩小镇中央。无论转向 0° 雨镇钟楼、292.5° 钟门星盘还是 315° 日晷广场，建筑群落、水道反光与天顶胡桃木桁架皆构成无死角的连续戏剧景观。",
-    pipeline:
-      "先输出全环 16 方位高精环视概念母版与 32 组单体三视图，再于 Blender & Unity 6 中完成 360° 参数化大场景装配、多轮光场烘焙与矿山萤光/蓝雨灯田实机 360° 环视验收。",
-    specs: [
-      { label: "空间形态", value: "360° 全环无缝闭合微缩剧场大空间" },
-      { label: "场景分区", value: "雨镇钟楼 · 钟表桥屋 · 织云琴桥 · 矿山萤光 · 日晷广场" },
-      { label: "核心工程", value: "32 组单体建筑建模 + 立体书着色器 + Unity 6 光场烘焙" },
-      { label: "动态呈现", value: "矿山萤光 360° 实机环视循环 GIF" },
-    ],
-    media: {
-      hero: "/portfolio-2026/astra-ring-360/hero.webp",
-      stamp: "/portfolio-2026/astra-ring-360/stamp.webp",
-      secondary: "/portfolio-2026/astra-ring-360/secondary.webp",
-      secondaryCaption: "292.5° · 钟门与天文星盘环视节点",
-      gif: "/portfolio-2026/astra-ring-360/reel.gif",
-      gifAspect: "landscape",
-      gallery: [
-        { src: "/portfolio-2026/astra-ring-360/plate-01.webp", caption: "000° 环视节点 · 雨镇钟楼与纸艺穹顶" },
-        { src: "/portfolio-2026/astra-ring-360/plate-02.webp", caption: "292.5° 环视节点 · 钟门与天文星盘" },
-        { src: "/portfolio-2026/astra-ring-360/plate-03.webp", caption: "315° 环视节点 · 日晷广场与水彩光场" },
-        { src: "/portfolio-2026/astra-ring-360/plate-04.webp", caption: "钟表桥屋与运河水道实景光场渲染" },
-        { src: "/portfolio-2026/astra-ring-360/plate-05.webp", caption: "360° 环形连续微缩小镇全景展开图" },
-      ],
-    },
-  },
-  {
-    index: "18",
-    slug: "xishan-houqi",
-    volume: "spatial",
-    title: "溪山候气",
-    enTitle: "Vitality of Streams & Mountains",
-    subtitle: "北宋范宽《溪山行旅图》真三维太行地质重建与活态水墨",
-    sealChar: "候",
-    date: "2026.11",
-    role: "三维工程与着色器主创 · 任玄奇",
-    medium: "Blender 5.2 (EEVEE) · 4K 真三维 · 5 套水墨体系",
-    badge: "三阶段真三维大场景旗舰工程",
-    highlights: [
-      "严格基于台北故宫原卷在 Blender 5.2 重建可自由漫游的太行地质山水",
-      "零后期原生构建宋绢设色、生宣五墨、米氏云山等 5 套水墨体系与 24 项动态演出",
-    ],
-    summary:
-      "让千年绢本立轴在真三维空间中呼吸起来：完整重建主峰雨点皴岩体、溪桥骡队与飞瀑云岚，并在纯原生着色器中实现五种古典水墨流派切换与二十四候活态动态。",
-    concept:
-      "传统古画数字化往往止步于 2.5D 图层拉片。《溪山候气》反向深入地质结构与笔墨光学本身，在真实三维空间中再造范宽的「三远」构图，使山雾平流、松林山风、瀑布垂落与冬雪覆峰全部源于真实的几何与光照物理。",
-    pipeline:
-      "分 Stage A（Pass 8.8 真三维太行地质建模与 19 组古建行旅装配）、Stage B（5 套零合成节点原生 EEVEE 水墨 Look-Dev）、Stage C（24 项零外部脚本原生三维动态演出）三阶段独立封存。",
-    specs: [
-      { label: "三维引擎", value: "Blender 5.2 · BLENDER_EEVEE（零后期合成）" },
-      { label: "材质体系", value: "宋绢设色 / 生宣五墨 / 米氏湿墨等 5 套节点体系" },
-      { label: "动态演出", value: "24 项原生候气动态（山风、云岚、飞瀑、积雪、行旅）" },
-      { label: "动态呈现", value: "D24 候气总合成竖幅立轴循环 GIF" },
-    ],
-    media: {
-      hero: "/portfolio-2026/xishan-houqi/hero.webp",
-      stamp: "/portfolio-2026/xishan-houqi/stamp.webp",
-      secondary: "/portfolio-2026/xishan-houqi/secondary.webp",
-      secondaryCaption: "STAGE B1 · 宋绢设色真三维渲染",
-      gif: "/portfolio-2026/xishan-houqi/reel.gif",
-      gifAspect: "portrait",
-      gallery: [
-        { src: "/portfolio-2026/xishan-houqi/plate-01.webp", caption: "五套原生 Blender 三维水墨体系总览（Stage B）" },
-        { src: "/portfolio-2026/xishan-houqi/plate-02.webp", caption: "B1 宋绢设色精修 4K 真三维渲染" },
-        { src: "/portfolio-2026/xishan-houqi/plate-03.webp", caption: "B2 纯水墨生宣五墨 4K 真三维渲染" },
-        { src: "/portfolio-2026/xishan-houqi/plate-04.webp", caption: "北宋范宽原卷 vs 真三维太行地质重建对照" },
-        { src: "/portfolio-2026/xishan-houqi/plate-05.webp", caption: "三维水墨着色节点与镜头审校板" },
-      ],
-    },
-  },
-  {
-    index: "19",
-    slug: "qinying-shadowplay",
-    volume: "spatial",
-    title: "秦影亮子",
-    enTitle: "Qin Shadowplay Stage",
-    subtitle: "国家级非遗华县皮影 × 碗碗腔双视角实时光学音画装置",
-    sealChar: "影",
-    date: "2026.12",
-    role: "视觉、光学引擎与 Blender 3D 开发 · 任玄奇",
-    medium: "双视角实时光学引擎 · Blender 5.2 (26,192 tris) · 四总线戏曲音频",
-    badge: "台前亮子 ⇄ 幕后真 3D 戏台双视角装置",
-    highlights: [
-      "视角 A 满屏白绢亮子：60 件精镂秦川牛皮分体精灵 + Z 轴离幕非均匀光学半影，112 秒一镜到底《东郭救狼》",
-      "视角 C 台前幕后：Blender 5.2 真三维关中微缩体素戏台 + 后台「五人忙」活体乐手与 11 位观众联动",
-    ],
-    summary:
-      "一幕白绢隔开台前幕后：前台是刀刻锐利与离幕柔焦交织的百年华县皮影大戏，一键切入后台则是油灯摇曳、碗碗腔五人忙与三签操偶的真三维微缩戏台。",
-    concept:
-      "真正打动人的皮影魅力不止于平面剪影，更在于「贴幕实、离幕虚」的物理光学半影与后台五人忙的烟火节奏。《秦影亮子》以双视角实时引擎同时还原这两种维度，并支持琉璃透彩与古韵墨影自由切换。",
-    pipeline:
-      "纯离线单文件内联 60 件无损 RGBA 牛皮精灵、22 段原生态戏曲唱念、零相移 STFT 5 轨民乐自动闪避音频总线与 26,192 三角面 Three.js 真三维关中戏台。",
-    specs: [
-      { label: "双视角引擎", value: "视角 A（满屏光学亮子）⇄ 视角 C（真 3D 关中微缩戏台）" },
-      { label: "光学与三维", value: "三级离幕非均匀半影 · Blender 5.2 26,192 面 GLB" },
-      { label: "戏曲声景", value: "四总线无削波引擎 · 22 段原速唱念 · 开口让板 -17dB" },
-      { label: "动态呈现", value: "台前幕后双视角实时演艺循环 GIF" },
-    ],
-    media: {
-      hero: "/portfolio-2026/qinying-shadowplay/hero.webp",
-      stamp: "/portfolio-2026/qinying-shadowplay/stamp.webp",
-      secondary: "/portfolio-2026/qinying-shadowplay/secondary.webp",
-      secondaryCaption: "VIEW C · 真三维关中微缩体素戏台",
-      gif: "/portfolio-2026/qinying-shadowplay/reel.gif",
-      gifAspect: "landscape",
-      gallery: [
-        { src: "/portfolio-2026/qinying-shadowplay/plate-01.webp", caption: "视角 A · 满屏白绢亮子《东郭救狼》实时光学投影" },
-        { src: "/portfolio-2026/qinying-shadowplay/plate-02.webp", caption: "分部位非均匀光学半影与 Z 轴离幕虚实控制" },
-        { src: "/portfolio-2026/qinying-shadowplay/plate-03.webp", caption: "视角 C · Blender 5.2 26,192 面真三维关中体素戏台" },
-        { src: "/portfolio-2026/qinying-shadowplay/plate-04.webp", caption: "后台「碗碗腔五人忙」全声部伴奏与活体体素观众" },
-        { src: "/portfolio-2026/qinying-shadowplay/plate-05.webp", caption: "台前幕后光学剖面沙盘结构标定档案" },
-      ],
-    },
-  },
-  {
-    index: "20",
-    slug: "seal-of-beijing-axis",
-    volume: "spatial",
-    title: "印落京华",
-    enTitle: "Seals of the Central Axis",
-    subtitle: "北京中轴线「六面六景」实时离轴三维传送门艺术",
-    sealChar: "印",
-    date: "2026.11",
-    role: "创意总监 / Three.js 与 GLSL 开发 · 任玄奇",
-    medium: "Three.js 0.186 · WebGL2 自定义 GLSL · 原创五声配乐",
-    badge: "六面六景离轴三维空间传送门",
-    highlights: [
-      "以传统木刻套色印章 × 宋刻宣纸美学，构筑六面立方体实时离轴三维传送门",
-      "一站囊括天坛、景山、万宁桥、先农坛、社稷坛、白塔六大地标与原创五声合成乐",
-    ],
-    summary:
-      "将一枚方寸朱印化作通往北京中轴线的六维空间窗口——旋转立方体或轻点印章，即可潜入六座历史地标的实时光影世界。",
-    concept:
-      "作品取「六印成方，印落京华」之意，把中轴线空间秩序转译为可把玩的立体方印。每一面印面既是木刻套色版画，又是基于离轴透视（Off-Axis Projection）的真三维视窗，移动视线时建筑深处随视角真实视差流动。",
-    pipeline:
-      "纯 Vanilla ES Modules + Three.js 0.186.1 + WebGL2 自定义 `onBeforeCompile` 着色与 HDR 离屏后处理，内置 WebAudio 五声音阶算法配乐并支持单文件离线 EXE 发布。",
-    specs: [
-      { label: "六大空间", value: "天坛 · 景山 · 万宁桥 · 先农坛 · 社稷坛 · 白塔" },
-      { label: "渲染技术", value: "WebGL2 离轴透视传送门 + HDR 离屏后处理" },
-      { label: "声景系统", value: "WebAudio 原创五声算法合成配乐" },
-      { label: "动态呈现", value: "实机交互与六景切换循环 GIF" },
-    ],
-    media: {
-      hero: "/portfolio-2026/seal-of-beijing-axis/hero.webp",
-      stamp: "/portfolio-2026/seal-of-beijing-axis/stamp.webp",
-      secondary: "/portfolio-2026/seal-of-beijing-axis/secondary.webp",
-      secondaryCaption: "SEAL 01 · 天坛套色三维视窗",
-      gif: "/portfolio-2026/seal-of-beijing-axis/reel.gif",
-      gifAspect: "landscape",
-      gallery: [
-        { src: "/portfolio-2026/seal-of-beijing-axis/plate-01.webp", caption: "《印落京华》六面六景空间立方体主视觉" },
-        { src: "/portfolio-2026/seal-of-beijing-axis/plate-02.webp", caption: "中轴印记 · 天坛三维木刻套色视窗" },
-        { src: "/portfolio-2026/seal-of-beijing-axis/plate-03.webp", caption: "中轴印记 · 景山万春亭视窗" },
-        { src: "/portfolio-2026/seal-of-beijing-axis/plate-04.webp", caption: "中轴印记 · 万宁桥水岸视窗" },
-        { src: "/portfolio-2026/seal-of-beijing-axis/plate-05.webp", caption: "中轴印记 · 妙应寺白塔视窗" },
-      ],
-    },
-  },
-  {
-    index: "21",
-    slug: "mare-erratum",
-    volume: "spatial",
-    title: "错海生态箱 · 化生仪",
-    enTitle: "Mare Erratum",
-    subtitle: "清宫《海错图》实时参数化海洋生物演化交互空间",
-    sealChar: "错",
-    date: "2026.11",
-    role: "创意与实时图形开发 · 任玄奇",
-    medium: "WebGL2 / GLSL · 参数化形态演化 · 生物声学",
-    badge: "未来物种 × 演化身体交互科学仪器",
-    highlights: [
-      "解构故宫清代《海错图》十二始祖谱系，程序化工笔实时渲染游弋奇美拉",
-      "集成 8-6-3 神经网络系统发育树、松烟墨海/清宫熟绢双画风与 WebAudio 声景",
-    ],
-    summary:
-      "一座漂浮于古典博物志与未来物种之间的思辨科学仪器：观者可在松烟墨海与熟绢画卷中亲手杂交演化《海错图》奇异生灵。",
-    concept:
-      "清代画家聂璜以传闻与实见绘就《海错图》，本身就是一部充满想象错漏（Erratum）的自然史。《错海生态箱》以算法延续这种「错的创造力」：令异纲海洋生物在实时物理场中牵丝盘旋、生成带有网状系统发育谱系的新种奇美拉。",
-    pipeline:
-      "基于 Three.js 自定义工笔/水墨 GLSL Shader 构建实时三维参数化形态引擎，接入神经网络特征推演、双模式宣绢视觉切换与实时 WebAudio 海洋生物声学合成。",
-    specs: [
-      { label: "文化母本", value: "清宫聂璜《海错图》十二始祖谱系" },
-      { label: "核心架构", value: "WebGL2 自定义 GLSL + 8-6-3 演化网络" },
-      { label: "视觉模式", value: "松烟墨海暗场 ⇄ 清宫熟绢亮场双模切换" },
-      { label: "动态呈现", value: "1080p 实机演化巡礼循环 GIF" },
-    ],
-    media: {
-      hero: "/portfolio-2026/mare-erratum/hero.webp",
-      stamp: "/portfolio-2026/mare-erratum/stamp.webp",
-      secondary: "/portfolio-2026/mare-erratum/secondary.webp",
-      secondaryCaption: "SPECIMEN · 故宫原卷 × 实时工笔对勘",
-      gif: "/portfolio-2026/mare-erratum/reel.gif",
-      gifAspect: "landscape",
-      gallery: [
-        { src: "/portfolio-2026/mare-erratum/plate-01.webp", caption: "《错海生态箱》松烟墨海 16:9 横版主视觉" },
-        { src: "/portfolio-2026/mare-erratum/plate-02.webp", caption: "故宫《海错图》原卷 × 程序化工笔活态对勘" },
-        { src: "/portfolio-2026/mare-erratum/plate-03.webp", caption: "异纲牵丝盘旋与奇美拉实时形态演化" },
-        { src: "/portfolio-2026/mare-erratum/plate-04.webp", caption: "网状系统发育树与神经网络标本展签" },
-        { src: "/portfolio-2026/mare-erratum/plate-05.webp", caption: "清宫熟绢模式 · 跨时空群落实时游弋" },
-      ],
-    },
-  },
-  {
-    index: "22",
-    slug: "timber-box-mortise",
-    volume: "spatial",
-    title: "营造暗匣",
-    enTitle: "The Timber Box",
-    subtitle: "宋明大木榫卯真布尔三维机关 × 五幕互动叙事空间",
-    sealChar: "匣",
-    date: "2026.12",
-    role: "三维建模、机关架构与 WebGL 开发 · 任玄奇",
-    medium: "Blender 1:32 参数化真布尔 · 离线 Three.js · 5 幕 24 节点",
-    badge: "中国传统木构营造技艺三维交互机关",
-    highlights: [
-      "外匣取明清穿带、燕尾、走马销与楔钉榫，内阁依宋《营造法式》构建五铺作斗栱",
-      "Blender 1:32 真挖卯口空腔与 PBR 实木材质，离线 WebGL 支持 360° 拆解与一键爆炸视图",
-    ],
-    summary:
-      "一具藏有宋代斗尖屋架的 1:32 实木机关匣：亲手拨动走马销与楔钉榫层层解构，在五幕 24 个叙事节点中读懂三代匠人守阁往事。",
-    concept:
-      "以人类非物质文化遗产「中国传统木结构建筑营造技艺」为内核，《营造暗匣》拒绝贴图伪装，在真三维里为每一根梁枋、斗栱与销钉挖出真实卯口，让拆装解谜动作本身成为学习古典木构力学的直观路径。",
-    pipeline:
-      "Blender 参数化真布尔建模 + PBR 实木微距贴图 + 离线 Three.js 实时渲染与镜头运镜状态机，配套 12 件号件图鉴、12 条非遗线索及自动化状态机连通性校验。",
-    specs: [
-      { label: "木构体系", value: "明清小木作外匣 × 宋《营造法式》五铺作斗栱内阁" },
-      { label: "交互规模", value: "5 幕 24 节点 · 12 件号件 · 12 条线索 · 4 大结局" },
-      { label: "三维精度", value: "1:32 比例 · 真布尔挖卯口与内部空腔" },
-      { label: "部署架构", value: "100% 离线 WebGL · 支持 360° 环视与一键爆炸视图" },
-    ],
-    media: {
-      hero: "/portfolio-2026/timber-box-mortise/hero.webp",
-      stamp: "/portfolio-2026/timber-box-mortise/stamp.webp",
-      secondary: "/portfolio-2026/timber-box-mortise/secondary.webp",
-      secondaryCaption: "CODEX · 宋式斗栱与榫卯爆炸拆解图",
-      gallery: [
-        { src: "/portfolio-2026/timber-box-mortise/plate-01.webp", caption: "《营造暗匣》1:32 宋明大木榫卯真布尔三维主视觉" },
-        { src: "/portfolio-2026/timber-box-mortise/plate-02.webp", caption: "宋《营造法式》五铺作斗栱与穿带燕尾爆炸拆解图鉴" },
-      ],
-    },
-  },
-  {
-    index: "23",
-    slug: "terrarium-dome",
-    volume: "spatial",
-    title: "悬穹生态匣",
-    enTitle: "Terrarium Dome",
-    subtitle: "从白垩纪到石壁之龙 · 3,000㎡ 异形三屏沉浸空间提案",
-    sealChar: "穹",
-    date: "2026.12",
-    role: "总导演与三屏视觉技术 · 任玄奇 ｜ 生物顾问 · 常睿",
-    medium: "99m×20m 1:5 三波浪弧幕 · 10692×2160 · 五幕 16 镜",
-    badge: "巨型异形三屏沉浸场馆空间概念",
-    highlights: [
-      "将 3,000㎡ 异形三屏场馆转化为活体自然史微缩玻璃生态观测装置",
-      "规划三叠纪至洞穴火光五幕 16 镜 1:5 超宽幅扁平共时海陆空奇观",
-    ],
-    summary:
-      "跳出传统恐龙纪录片单线叙事，以「悬穹生态匣」将 99 米三波浪巨幕化为透明地质标本群，让三叠纪微光、白垩纪万类竞逐与人类石壁火光在同一穹顶下交汇。",
-    concept:
-      "面对 10692×2160 的 1:5 极端异形弧幕比例，作品将屏幕天然分割为错落悬浮的生态观察匣：观者仰首可见顶箱恐龙哈雾与天窗飞鸟，平视则尽览海陆空共时演化的深时剧场。",
-    pipeline:
-      "完成五幕空间沉浸故事线、16 镜完整分镜视觉母版、5 张高精度分幕展板与提案书编撰。",
-    specs: [
-      { label: "主屏规格", value: "99m × 20m 对称三波浪弧幕（10692 × 2160）" },
-      { label: "叙事架构", value: "五幕 16 镜 · 5 分钟沉浸三屏影像方案" },
-      { label: "主创分工", value: "任玄奇（总导演与三屏视觉）/ 常睿（生物历史顾问）" },
-      { label: "归档状态", value: "2026.12 完整提案与 16 镜分镜成图归档" },
-    ],
-    media: {
-      hero: "/portfolio-2026/terrarium-dome/hero.webp",
-      stamp: "/portfolio-2026/terrarium-dome/stamp.webp",
-      secondary: "/portfolio-2026/terrarium-dome/secondary.webp",
-      secondaryCaption: "ACT V · 石壁之龙火光重塑",
-      gallery: [
-        { src: "/portfolio-2026/terrarium-dome/plate-01.webp", caption: "第一幕 · 三叠纪：暗场微光破土（1:5 弧幕）" },
-        { src: "/portfolio-2026/terrarium-dome/plate-02.webp", caption: "第二幕 · 侏罗纪：巨林深潜与生态扩容" },
-        { src: "/portfolio-2026/terrarium-dome/plate-03.webp", caption: "第三幕 · 白垩纪：海陆空扁平共时万类竞逐" },
-        { src: "/portfolio-2026/terrarium-dome/plate-04.webp", caption: "第四幕 · 大灭绝：骤寂与生态匣封存" },
-        { src: "/portfolio-2026/terrarium-dome/plate-05.webp", caption: "第五幕 · 石壁之龙：火光重塑文明图腾" },
-      ],
-    },
-  },
-  {
-    index: "24",
-    slug: "pvz-vr-diorama",
-    volume: "spatial",
-    title: "PvZ VR 桌面沙盘",
-    enTitle: "PvZ MR Diorama",
-    subtitle: "Meta Quest 3 真彩 MR「破屏拉出 2D→3D」空间交互实验",
-    sealChar: "弈",
-    date: "2026.12",
-    role: "XR 交互设计与 Unity 6 开发 · 任玄奇",
-    medium: "Unity 6 · OpenXR · XR Hands · Meta Quest 3 MR",
-    badge: "破屏混合现实空间交互实验",
-    highlights: [
-      "首创「松手即成平面、裸手抓拉即破屏立体化」的 2D⇄3D 空间折叠交互",
-      "基于 Unity 6 URP + Meta OpenXR 真彩透视，把经典平面草坪直接拉出至真实书桌",
-    ],
-    summary:
-      "用双手直接捏住虚拟屏幕里的 2D 草坪，向真实书桌一拉——纸片般的植物与僵尸瞬间沿着空间纵深立起，变成可俯身细看的真彩 MR 微缩沙盘。",
-    concept:
-      "思考混合现实（MR）究竟如何超越「把平面窗口贴在空中」。本项目借大众最熟悉的 2D 塔防图式做空间实验，利用手势追踪将二维屏幕与三维实体桌面的边界具身化、弹性化。",
-    pipeline:
-      "采用 Unity 6 + URP 17.3 + OpenXR 1.19 + XR Hands + AR Foundation + Blender 5.2 构建，兼顾 Quest 3 真彩透视实机运行与 PC 书房验证双端。",
-    specs: [
-      { label: "开发栈", value: "Unity 6 + URP 17.3 + OpenXR + XR Hands" },
-      { label: "核心交互", value: "真彩透视 MR + 裸手 2D→3D 破屏拉出" },
-      { label: "目标设备", value: "Meta Quest 3 独立一体机 / PC 书房模式" },
-      { label: "三维管线", value: "Blender 5.2 立体景深层叠与实景校光" },
-    ],
-    media: {
-      hero: "/portfolio-2026/pvz-vr-diorama/hero.webp",
-      stamp: "/portfolio-2026/pvz-vr-diorama/stamp.webp",
-      secondary: "/portfolio-2026/pvz-vr-diorama/secondary.webp",
-      secondaryCaption: "STAGE 01 · 裸手破屏拉出 3D 草坪",
-      gallery: [
-        { src: "/portfolio-2026/pvz-vr-diorama/plate-01.webp", caption: "Unity 6 + Quest 3 真彩 MR 书房微缩沙盘实拍" },
-        { src: "/portfolio-2026/pvz-vr-diorama/plate-02.webp", caption: "破屏交互态 01 · 桌面 2D 经典屏幕" },
-        { src: "/portfolio-2026/pvz-vr-diorama/plate-03.webp", caption: "破屏交互态 02 · 裸手抓拉破屏展开 3D 草坪" },
-        { src: "/portfolio-2026/pvz-vr-diorama/plate-04.webp", caption: "侧向 68° 真 2.5D 立体深度层叠验证" },
-      ],
-    },
-  },
-  {
-    index: "25",
-    slug: "dreamcore-classroom",
-    volume: "spatial",
-    title: "梦核教室 · 单图三维重建",
-    enTitle: "Dreamcore Classroom 3D",
-    subtitle: "AI 驱动 Blender 5.2 单图场景几何还原与物理重打光",
-    sealChar: "境",
-    date: "2026.08",
-    role: "技术美术与管线研发 · 任玄奇",
-    medium: "Blender 5.2 Cycles · 47 轮迭代 · WebGL 互动版",
-    badge: "AI 辅助三维重建方法论代表作",
-    highlights: [
-      "仅凭单张参考静帧，以 Agent + BlenderMCP 完成 47 轮全场景几何与材质还原",
-      "同步产出 36 页系统技术报告、Cycles 终稿渲染与浏览器 WebGL 互动校准版",
-    ],
-    summary:
-      "验证「人工智能调用专业三维软件」的极致边界：从一张平面梦核教室图像出发，逆推相机焦距、空间透视、窗外植被与真实光传输。",
-    concept:
-      "针对生成式 AI 难以精确控制三维拓扑与可编辑资产的痛点，本项目以一间充满千禧记忆的教室为样本，探索「线稿门禁 + 深度图双门验证 + 离线 Cycles 与实时 Web 对照」的可复现人机协同三维重建范式。",
-    pipeline:
-      "由白模 Stage 01 相机匹配起步，经 v001–v047 持续精修几何结构、程序化黑板/课桌磨损材质、分层天光与程序植被，形成可迁移工程与 CCAC 2026 论文支撑实证。",
-    specs: [
-      { label: "迭代版本", value: "v001 → v047 共 47 轮闭环审片" },
-      { label: "渲染双端", value: "Blender 5.2 Cycles 离线终稿 + WebGL 互动版" },
-      { label: "文档沉淀", value: "36 页 A4 完整技术报告（18 图 9 表）" },
-      { label: "验证体系", value: "参考图 / 线稿 / 深度三向定量门禁" },
-    ],
-    media: {
-      hero: "/portfolio-2026/dreamcore-classroom/hero.webp",
-      stamp: "/portfolio-2026/dreamcore-classroom/stamp.webp",
-      secondary: "/portfolio-2026/dreamcore-classroom/secondary.webp",
-      secondaryCaption: "COMPARE · 单张参考图 vs Cycles 重建",
-      gallery: [
-        { src: "/portfolio-2026/dreamcore-classroom/plate-01.webp", caption: "Blender 5.2 Cycles 终稿渲染（v047）" },
-        { src: "/portfolio-2026/dreamcore-classroom/plate-02.webp", caption: "单张参考图 vs 三维重建 Cycles 渲染对照" },
-        { src: "/portfolio-2026/dreamcore-classroom/plate-03.webp", caption: "离线 Cycles 与 WebGL 实时互动版视觉校准" },
-        { src: "/portfolio-2026/dreamcore-classroom/plate-04.webp", caption: "Stage 01 白模相机匹配与几何结构阶段" },
-      ],
-    },
-  },
-  {
-    index: "26",
-    slug: "gaussian-spatial-world",
-    volume: "spatial",
-    title: "几何权威 3DGS 空间重建",
-    enTitle: "Geometric-Authority 3DGS",
-    subtitle: "40 视角多机位三维高斯泼溅空间重建与 VR 漫游",
-    sealChar: "景",
-    date: "2026.11",
-    role: "研究与工程实现 · 任玄奇",
-    medium: "3D Gaussian Splatting · 40 视角阵列 · Unity VR",
-    badge: "学术研究支撑工程 · Phase 38",
-    highlights: [
-      "建立「几何权威优先」的 40 视角（5×8 阵列）AI 纪实写实多视角合成规范",
-      "完成高精度 3DGS 点云重建并成功部署至 Unity VR 实时漫游环境",
-    ],
-    summary:
-      "直面生成式三维重建中的几何漂移与多视角冲突，通过先验空间几何锁定 40 个标准采集机位，打造可步入的写实三维高斯泼溅空间。",
-    concept:
-      "本项目同时构成《从单帧逼真到空间关系》一文的核心技术实验：在自由生成与刚性几何约束之间建立可控桥梁，使生成图像真正具备跨视角空间一致性与可漫游的物理临场感。",
-    pipeline:
-      "历经 38 个阶段工程迭代与完整失败谱系留档，涵盖多视角合成阵列校准、高斯泼溅训练收敛、伪影剔除及 Unity VR 工程实时渲染验证。",
-    specs: [
-      { label: "采集阵列", value: "5 × 8 共 40 视角几何锁定全景机位" },
-      { label: "空间技术", value: "3D Gaussian Splatting + Unity VR" },
-      { label: "工程跨度", value: "Phase 01–38 完整证据索引与冻结归档" },
-      { label: "学术关联", value: "同济大学文化元宇宙大会宣读论文实验底座" },
-    ],
-    media: {
-      hero: "/portfolio-2026/gaussian-spatial-world/hero.webp",
-      stamp: "/portfolio-2026/gaussian-spatial-world/stamp.webp",
-      secondary: "/portfolio-2026/gaussian-spatial-world/secondary.webp",
-      secondaryCaption: "ARRAY 5×8 · 40 视角多机位采集总览",
-      gallery: [
-        { src: "/portfolio-2026/gaussian-spatial-world/plate-01.webp", caption: "几何权威 3DGS 空间重建成品视点 01" },
-        { src: "/portfolio-2026/gaussian-spatial-world/plate-02.webp", caption: "几何权威 3DGS 空间重建成品视点 02" },
-        { src: "/portfolio-2026/gaussian-spatial-world/plate-03.webp", caption: "几何权威 3DGS 空间重建成品视点 03" },
-        { src: "/portfolio-2026/gaussian-spatial-world/plate-04.webp", caption: "40 视角多机位全景采集阵列总览（5×8）" },
       ],
     },
   },
