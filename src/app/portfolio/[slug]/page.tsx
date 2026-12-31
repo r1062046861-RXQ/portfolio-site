@@ -1,19 +1,18 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import {
-  allProjects,
-  getAdjacentProjects,
-  getProjectBySlug,
-} from "@/data/portfolio2025";
-import { ProjectDetailView } from "../_components/ProjectDetailView";
+  getAdjacentWorks,
+  getWorkBySlug,
+  VOLUMES,
+  WORKS_2026,
+} from "@/data/portfolio2026";
+import { WorkArchivePage } from "../_components/WorkArchivePage";
 import "../portfolio.css";
 
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return allProjects.map((project) => ({
-    slug: project.slug,
-  }));
+  return WORKS_2026.map((w) => ({ slug: w.slug }));
 }
 
 export async function generateMetadata({
@@ -22,32 +21,23 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
-  const project = getProjectBySlug(slug);
-  if (!project) {
-    return { title: "未找到作品 | 任玄奇作品集" };
-  }
+  const work = getWorkBySlug(slug);
+  if (!work) return { title: "作品未找到 | 任玄奇作品集" };
   return {
-    title: `${project.title} (${project.no}) | 任玄奇作品集`,
-    description: project.summary,
+    title: `${work.title}（${work.enTitle}）| 任玄奇作品集`,
+    description: `${work.subtitle} — ${work.summary}`,
   };
 }
 
-export default async function ProjectDetailPage({
+export default async function PortfolioWorkDetailPage({
   params,
 }: {
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const project = getProjectBySlug(slug);
-  if (!project) {
-    notFound();
-  }
-  const { prev, next } = getAdjacentProjects(slug);
-  return (
-    <ProjectDetailView
-      initialProject={project}
-      prevProject={prev}
-      nextProject={next}
-    />
-  );
+  const work = getWorkBySlug(slug);
+  if (!work) notFound();
+  const volume = VOLUMES.find((v) => v.id === work.volume) ?? VOLUMES[0];
+  const { prev, next } = getAdjacentWorks(work.slug);
+  return <WorkArchivePage work={work} volume={volume} prev={prev} next={next} />;
 }

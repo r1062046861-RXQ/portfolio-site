@@ -1,14 +1,20 @@
 import type { Metadata } from "next";
-import { allProjects, siteConfig } from "@/data/portfolio2025";
-import { PortfolioHome } from "./_components/PortfolioHome";
+import { SITE_PROFILE, VOLUMES, WORKS_2026 } from "@/data/portfolio2026";
+import { DarkroomPortfolio } from "./_components/DarkroomPortfolio";
 import "./portfolio.css";
 
 export const metadata: Metadata = {
-  title: "任玄奇作品集 | 数字艺术 · 虚拟现实艺术 · 实验影像",
+  title: "任玄奇作品集 | 2025–2027 暗房星轨五卷策展档案",
   description:
-    "任玄奇作品集（2021—2026）：涵盖艺术创作、科研课题项目与商业项目共 17 件完整档案，以及最新学术论文与展览展映记录。",
+    "任玄奇个人作品集（2025—2027）：按实验性作品、影视动画、沉浸与三维空间、游戏作品、商业与造物五大卷宗编目，展出 40 件核心作品及 31 组多镜循环 GIF。",
 };
 
 export default function PortfolioPage() {
-  return <PortfolioHome initialSite={siteConfig} projects={allProjects} />;
+  return (
+    <DarkroomPortfolio
+      site={SITE_PROFILE}
+      volumes={VOLUMES}
+      works={WORKS_2026}
+    />
+  );
 }
