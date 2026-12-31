@@ -33,7 +33,6 @@ const CONTAIN_HERO_SLUGS = new Set([
   "extra-time",
   "xishan-houqi",
   "dreamcore-classroom",
-  "whos-on-duty-today",
   "earth-baby-luckers",
   "yawu-hongya-ip",
   "xunmao-1956",

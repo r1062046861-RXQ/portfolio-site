@@ -44,10 +44,10 @@ export const VOLUMES: VolumeMeta[] = [
     title: "游戏作品",
     enTitle: "Independent Games",
     shortLabel: "游戏",
-    tagline: "2.5D 提灯实光中医肉鸽 · PPU=16 跨纪元像素动作",
+    tagline: "中医实光肉鸽 · 像素动作 · 二十四节气卡牌 · 绘本模拟经营",
     description:
-      "两款全周期重度开发的原创独立游戏：水墨风中医辨证策略卡牌《五行医道》v1.3.0 与 Unity 6 玄凤鹦鹉像素动作肉鸽《羽冠勇者团》。",
-    featuredLine: "五行医道 v1.3.0 · 羽冠勇者团（CREST KNIGHTS）",
+      "四款风格迥异的原创独立游戏：水墨 2.5D 中医卡牌《五行医道》、Unity 6 像素肉鸽《羽冠勇者团》、二十四节气策略卡牌《四时农博弈》与绘本风双主角排班经营手游《今天谁上班》。",
+    featuredLine: "五行医道 · 羽冠勇者团 · 四时农博弈（24节气）· 今天谁上班",
   },
   {
     id: "commercial",

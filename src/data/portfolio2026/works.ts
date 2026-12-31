@@ -1131,7 +1131,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
 
-  // ===================== 卷 IV · 游戏作品（仅两款核心大作）(27–28) =====================
+  // ===================== 卷 IV · 游戏作品（四款原创独立游戏）(27–30) =====================
   {
     index: "27",
     slug: "wuxing-yidao",
@@ -1221,10 +1221,98 @@ export const WORKS_2026: WorkEntry[] = [
       ],
     },
   },
-
-  // ===================== 卷 V · 商业与造物（品牌 IP / 文创 / 商业小片与文旅）(29–40) =====================
   {
     index: "29",
+    slug: "solar-terms-gambit",
+    volume: "games",
+    title: "四时农博弈 · 24节气",
+    enTitle: "Solar Terms Gambit",
+    subtitle: "二十四节气太阳黄经 × 馆藏农具 · 明清木刻版画数字策略卡牌游戏",
+    sealChar: "历",
+    date: "2026.12",
+    role: "游戏系统策划、视觉与前端开发 · 任玄奇 / 常睿",
+    medium: "100% 离线 HTML5/ES6 卡牌游戏 · 53 卷木刻原画 · 48 牌 96 形态",
+    badge: "二十四节气数字策略卡牌游戏",
+    highlights: [
+      "严格依太阳黄经 0°–345° 纯阳历法构建回合驱动，激活 8 件中国农业博物馆馆藏农具与 16 项古农书策法",
+      "53 卷独立明清木刻版画原画、48 张基础/强化共 96 形态卡牌、5 尊农患试炼 Boss 及 6+17 独立国风音画",
+    ],
+    summary:
+      "将二十四节气、七十二候与静卧展柜的曲辕犁、龙骨水车转化为可上手对弈的时令卡牌棋局——在顺应天时的牌组博弈间抵御五尊农患试炼。",
+    concept:
+      "以「器顺天时」为底层战斗法则：每一件农具与古农书策法只有在对应的太阳黄经节气打出才能触发二分二至天时共振。全游戏采用胶片暗房低饱和底色与传统木刻线描，配合「星盘序幕 → 聚焦教学 → 四时实战 → 全册图鉴」直觉交互动线，做到双击离线零报错畅玩。",
+    pipeline:
+      "完成数值平衡仿真、53 卷独立明清木刻版画原画、6 首分场景国风配乐 + 17 枚实录交互音效、100% 离线 HTML5/ES6 卡牌引擎与端到端 Playwright 自动测试验证。",
+    specs: [
+      { label: "卡牌规模", value: "48 张卡牌（基础/强化共 96 形态）+ 5 尊农患试炼" },
+      { label: "历法机制", value: "太阳黄经 0°–345° · 24 节气 · 72 候天时共振" },
+      { label: "视听资产", value: "53 卷独立木刻版画原画 · 6 首配乐 + 17 枚音效" },
+      { label: "运行形态", value: "零安装纯离线 HTML5/ES6（1920×1080）· 实机循环 GIF" },
+    ],
+    media: {
+      hero: "/portfolio-2026/solar-terms-gambit/hero.webp",
+      stamp: "/portfolio-2026/solar-terms-gambit/stamp.webp",
+      secondary: "/portfolio-2026/solar-terms-gambit/secondary.webp",
+      secondaryCaption: "CARDS · 馆藏农具与二十四节气牌组",
+      gif: "/portfolio-2026/solar-terms-gambit/reel.gif",
+      gifAspect: "landscape",
+      gallery: [
+        { src: "/portfolio-2026/solar-terms-gambit/plate-01.webp", caption: "《四时农博弈：器顺天时》数字策略卡牌游戏总览 01" },
+        { src: "/portfolio-2026/solar-terms-gambit/plate-02.webp", caption: "太阳黄经纯阳历法与二十四节气回合驱动机制 02" },
+        { src: "/portfolio-2026/solar-terms-gambit/plate-03.webp", caption: "8 件中国农业博物馆馆藏农具与明清木刻卡牌系统 03" },
+        { src: "/portfolio-2026/solar-terms-gambit/plate-04.webp", caption: "五尊四时农患试炼与实机对局界面 04" },
+      ],
+    },
+  },
+  {
+    index: "30",
+    slug: "whos-on-duty-today",
+    volume: "games",
+    title: "今天谁上班",
+    enTitle: "Who's On Duty Today",
+    subtitle: "欧式绘本水粉剪纸风 · 双主角「共享岗位」竖屏模拟经营手游",
+    sealChar: "班",
+    date: "2026.11",
+    role: "游戏策划、全套视觉美术架构与原型开发 · 任玄奇",
+    medium: "2D 竖屏模拟经营手游 · 1,093 件模块化换装/家具美术资产",
+    badge: "原创休闲模拟经营独立手游",
+    highlights: [
+      "「一个班，两个人轮着上」——猫（小满）与狐（小暇）轮班共享岗位，把腾出的空档留给进修、副业与合租生活",
+      "深度构建欧式绘本水粉剪纸美术圣经：含双主角 3D 纸艺三视图、6 套手绘织物面料、手绘记忆插画与 1,093 件分级换装及公寓家具精灵",
+    ],
+    summary:
+      "一个有班却想喘口气，一个待业却渴望开工——在温和幽默的排班抉择间，陪伴小满与小暇经营合租公寓、周末副业集市与阳台夜灯下的松弛日常。",
+    concept:
+      "游戏将当代年轻人对「通勤、内卷与生活留白」的共鸣转化为轻盈可爱的共享排班策略：周一至周六由两位主角灵活轮岗，用挣来的工钱装扮客厅、厨房、书房与阳台，解锁版画进修与贴纸小摊等生活记忆插画。全作摒弃廉价扁平手游 UI，以手撕纸片、实拍织物肌理与手绘水粉笔触营造温暖可触的绘本世界。",
+    pipeline:
+      "完整沉淀游戏策划书、全套绘本记忆插画、小满/小暇 3D 纸艺三视图、6 种定制织物面料图谱、1,093 件分层可换装角色/房间家具序列图与多轮 UI 实机原型（v1.0.3），并同步制作 9:16 宣发短片。",
+    specs: [
+      { label: "游戏类型", value: "2D 竖屏休闲模拟经营 · 排班策略 + 公寓装扮养成" },
+      { label: "美术体系", value: "欧式绘本水粉 × 纸艺肌理（小满 / 小暇双主角）" },
+      { label: "资产体量", value: "1,093 件分级换装/动作精灵 · 6 套织物 · 全套手绘记忆插画" },
+      { label: "动态呈现", value: "全套记忆插画、实机 UI、双主角三视图与服饰设定循环 GIF" },
+    ],
+    media: {
+      hero: "/portfolio-2026/whos-on-duty-today/hero.webp",
+      stamp: "/portfolio-2026/whos-on-duty-today/stamp.webp",
+      secondary: "/portfolio-2026/whos-on-duty-today/secondary.webp",
+      secondaryCaption: "UI v1.0.3 · 竖屏游戏主菜单实机",
+      gif: "/portfolio-2026/whos-on-duty-today/reel.gif",
+      gifAspect: "landscape",
+      gallery: [
+        { src: "/portfolio-2026/whos-on-duty-today/plate-01.webp", caption: "绘本记忆插画 · 阳台灯笼与月下闲暇咖啡" },
+        { src: "/portfolio-2026/whos-on-duty-today/plate-02.webp", caption: "绘本记忆插画 · 桌前版画进修与手工创作" },
+        { src: "/portfolio-2026/whos-on-duty-today/plate-03.webp", caption: "双主角 3D 纸艺三视图设定（小满 & 小暇）" },
+        { src: "/portfolio-2026/whos-on-duty-today/plate-04.webp", caption: "六种定制织物面料与角色换装美术图谱" },
+        { src: "/portfolio-2026/whos-on-duty-today/plate-05.webp", caption: "移动端 v1.0.3 实机菜单、排班公寓与空间手绘背景" },
+        { src: "/portfolio-2026/whos-on-duty-today/plate-06.webp", caption: "绘本记忆插画 · 周末副业贴纸集市摆摊" },
+      ],
+    },
+  },
+
+  // ===================== 卷 V · 商业与造物（品牌 IP / 文创 / 商业小片与文旅）(31–40) =====================
+  {
+    index: "31",
     slug: "wu-zee-ip",
     volume: "commercial",
     title: "乌小吱 WU ZEE",
@@ -1267,7 +1355,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "30",
+    index: "32",
     slug: "earth-baby-luckers",
     volume: "commercial",
     title: "地球宝贝 · Luckers",
@@ -1310,7 +1398,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "31",
+    index: "33",
     slug: "yanwei-wind-altar",
     volume: "commercial",
     title: "燕尾镇风台",
@@ -1351,7 +1439,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "32",
+    index: "34",
     slug: "hehe-cloud-bridge",
     volume: "commercial",
     title: "国清云海 · 和合全案",
@@ -1393,7 +1481,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "33",
+    index: "35",
     slug: "yawu-hongya-ip",
     volume: "commercial",
     title: "雅屋 YAWU",
@@ -1436,7 +1524,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "34",
+    index: "36",
     slug: "zen-mood-ox",
     volume: "commercial",
     title: "对牛弹琴 · 禅牛",
@@ -1477,7 +1565,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "35",
+    index: "37",
     slug: "xunmao-1956",
     volume: "commercial",
     title: "鲟小铆 1956",
@@ -1520,7 +1608,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "36",
+    index: "38",
     slug: "beihu-porcelain-kv",
     volume: "commercial",
     title: "水月入烟火，北湖正生长",
@@ -1561,50 +1649,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "37",
-    slug: "solar-terms-gambit",
-    volume: "commercial",
-    title: "四时农博弈：器顺天时",
-    enTitle: "Solar Terms Gambit",
-    subtitle: "中国农业博物馆馆藏农具 × 二十四节气数字化交互文创",
-    sealChar: "历",
-    date: "2026.12",
-    role: "系统策划、视觉与前端开发 · 任玄奇 / 常睿",
-    medium: "离线 Web 交互文创 · 8 件馆藏农具 · 24 节气 72 候",
-    badge: "馆藏文物数字化交互文创方案",
-    highlights: [
-      "以太阳黄经 0°–345° 纯阳历法为时间轴，激活 8 件中国农业博物馆馆藏农具",
-      "集成 24 节气、72 候与 16 张古农书策法牌的零安装交互式博物馆展陈应用",
-    ],
-    summary:
-      "将静卧展柜的曲辕犁、龙骨水车与古农书智慧转化为可上手对弈的时令棋局，在顺应天时的取舍之间体悟中国农耕文明。",
-    concept:
-      "不同于枯燥的文物图文导览，作品以「器顺天时」为核心法则，让每一件农具只有在正确的太阳黄经节气打出才能触发共振，使观者在轻松互动中理解农时与器物的共生关系。",
-    pipeline:
-      "完成数值模型仿真、全套国风农具/节气矢量插画、100% 离线 HTML5 交互原型与 5 张 300DPI 展陈板式设计。",
-    specs: [
-      { label: "馆藏核心", value: "曲辕犁 · 龙骨水车 · 风扇车等 8 件代表农具" },
-      { label: "历法系统", value: "太阳黄经 0°–345° · 24 节气 · 72 候" },
-      { label: "部署形态", value: "纯前端零安装离线可运行（1920×1080 适配）" },
-      { label: "动态呈现", value: "实机演示循环 GIF" },
-    ],
-    media: {
-      hero: "/portfolio-2026/solar-terms-gambit/hero.webp",
-      stamp: "/portfolio-2026/solar-terms-gambit/stamp.webp",
-      secondary: "/portfolio-2026/solar-terms-gambit/secondary.webp",
-      secondaryCaption: "BOARD 03 · 馆藏农具卡牌系统",
-      gif: "/portfolio-2026/solar-terms-gambit/reel.gif",
-      gifAspect: "landscape",
-      gallery: [
-        { src: "/portfolio-2026/solar-terms-gambit/plate-01.webp", caption: "《四时农博弈：器顺天时》总览展板 01" },
-        { src: "/portfolio-2026/solar-terms-gambit/plate-02.webp", caption: "太阳黄经纯阳历法与二十四节气机制展板 02" },
-        { src: "/portfolio-2026/solar-terms-gambit/plate-03.webp", caption: "8 件中国农业博物馆馆藏农具卡牌系统 03" },
-        { src: "/portfolio-2026/solar-terms-gambit/plate-04.webp", caption: "四时农患试炼与实机对局界面 04" },
-      ],
-    },
-  },
-  {
-    index: "38",
+    index: "39",
     slug: "water-ring-8090",
     volume: "commercial",
     title: "水中套圈 8090",
@@ -1644,49 +1689,6 @@ export const WORKS_2026: WorkEntry[] = [
         { src: "/portfolio-2026/water-ring-8090/plate-03.webp", caption: "冰封物理机关主题" },
         { src: "/portfolio-2026/water-ring-8090/plate-04.webp", caption: "80s 霓虹主题与透光亚克力折射" },
         { src: "/portfolio-2026/water-ring-8090/plate-05.webp", caption: "侧视真三维实体机身与机械按键" },
-      ],
-    },
-  },
-  {
-    index: "39",
-    slug: "whos-on-duty-today",
-    volume: "commercial",
-    title: "今天谁上班 · 宣传片",
-    enTitle: "Who's On Duty Trailer",
-    subtitle: "9:16 竖屏风格化日常轻喜剧商业宣传短片",
-    sealChar: "班",
-    date: "2026.11",
-    role: "视觉策划与宣传片制作 · 任玄奇",
-    medium: "1080×1920 24fps · 56.5s · 竖屏商业宣发片",
-    badge: "竖屏风格化商业宣传短片",
-    highlights: [
-      "以轻喜剧笔触解构都市日常排班与生活切片，配套 28 帧色彩一致性审校",
-      "竖屏全幅无字叙事，以阳台举杯、街角面包房与公园石桥串联明快生活剧场",
-    ],
-    summary:
-      "在「今天谁上班」的幽默日常命题下，打造温暖明媚的手绘插画感 9:16 竖屏宣发短片，精准适配移动端社交传播。",
-    concept:
-      "从当代年轻人共鸣的通勤与排班瞬间切入，以高饱和明亮色调与零字幕纯视觉镜头语言，为产品注入松弛幽默的记忆点。",
-    pipeline:
-      "历经 v1–v4 四轮节奏与色调精调，完成 1080×1920 24fps 竖屏无字正式成片、响度标准化及 28 帧时间线色彩质检。",
-    specs: [
-      { label: "成片规格", value: "1080 × 1920（9:16 竖屏全幅）· 56.5 秒 · 24fps" },
-      { label: "视觉质感", value: "明快手绘日常插画 · 零硬字纯视觉叙事" },
-      { label: "质检体系", value: "28 帧全片时间线与色彩节奏审校" },
-      { label: "动态呈现", value: "竖屏正式成片精选四段循环 GIF" },
-    ],
-    media: {
-      hero: "/portfolio-2026/whos-on-duty-today/hero.webp",
-      stamp: "/portfolio-2026/whos-on-duty-today/stamp.webp",
-      secondary: "/portfolio-2026/whos-on-duty-today/secondary.webp",
-      secondaryCaption: "KEYFRAME K3 · 街角面包房晨景",
-      gif: "/portfolio-2026/whos-on-duty-today/reel.gif",
-      gifAspect: "portrait",
-      gallery: [
-        { src: "/portfolio-2026/whos-on-duty-today/plate-01.webp", caption: "关键帧 K8 · 阳台上举杯致敬日常" },
-        { src: "/portfolio-2026/whos-on-duty-today/plate-02.webp", caption: "关键帧 K3 · 街角面包房晨景" },
-        { src: "/portfolio-2026/whos-on-duty-today/plate-03.webp", caption: "关键帧 K7b · 公园石桥午后" },
-        { src: "/portfolio-2026/whos-on-duty-today/plate-04.webp", caption: "28 帧全片节奏与色彩审校印相表" },
       ],
     },
   },
