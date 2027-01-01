@@ -293,7 +293,7 @@ export function DossierDrawer({
             <div>
               <div className="dx-heading-row">
                 <h2 className="dx-title">全馆 {allWorks.length} 件作品档案总目</h2>
-                <span className="dx-en-watermark">Complete 2025–2027 Index</span>
+                <span className="dx-en-watermark">Complete 2023–2027 Index</span>
               </div>
               <p
                 style={{

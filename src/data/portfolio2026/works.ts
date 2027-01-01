@@ -1,7 +1,7 @@
 import type { WorkEntry } from "./schema";
 
 export const WORKS_2026: WorkEntry[] = [
-  // ===================== 卷 I · 沉浸与三维空间（VR / XR / 三维场景 / 交互空间）(01–12) =====================
+  // ===================== 卷 I · 沉浸与三维空间（VR / MR / 三维大场景 / 交互空间）(01–12) =====================
   {
     index: "01",
     slug: "one-sqm-weather-vr",
@@ -515,9 +515,99 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
 
-  // ===================== 卷 II · 实验性作品（实验影像 · 实验艺术）(13–20) =====================
+  // ===================== 卷 II · 实验性作品（国家级获奖实验影像 · 实验艺术）(13–22) =====================
   {
     index: "13",
+    slug: "collapse",
+    volume: "experimental",
+    title: "坍缩",
+    enTitle: "Collapse",
+    subtitle: "第十四届全国美展入选 · 三联屏阿兹海默症主观感知 AI 实验影像",
+    sealChar: "缩",
+    date: "2023—2025",
+    role: "独立创作 · 任玄奇",
+    medium: "4096×1080 超宽三联屏 · 3m45s · 3×3 九宫格动态展演",
+    badge: "第十四届全国美展 · 海南岛国际电影节",
+    awardFlag: true,
+    highlights: [
+      "入选第十四届全国美术作品展览（实验艺术、数字艺术与动画展区）、第七届海南岛国际电影节实验影像单元及青年影像艺术 100 展",
+      "以三联屏三章节对应阿兹海默症早/中/晚期，将记忆解体、空间扭曲与感官失序转化为深沉的沉浸式观看体验",
+    ],
+    summary:
+      "伸向不可触及之处，身体逐渐模糊，记忆缓缓坠落——以 16:3 超宽三联屏进入阿兹海默症患者的主观感知世界，在溶解与失真之间呼唤理解与生命尊严。",
+    concept:
+      "《坍缩》是一部由生成式人工智能视觉技术创作的三屏实验影像，分为早、中、晚三个病程章节：空间的解体、形象的扭曲、时间的凝滞与感官的迷途。作品不猎奇病痛，而是通过多联屏并置的记忆崩落与重影凝视，邀请观者站在患者视角体会遗忘深处的孤独与悲怆。网页端将三段三联屏母版叠排为满幅 3×3 九宫格同步循环动图。",
+    pipeline:
+      "围绕阿兹海默症病理研究与视觉转译构建多阶段生成式影像管线，完成 4096×1080 / 3840×1280 三联屏展映母版（3 分 45 秒），先后亮相中国美术家协会第十四届全国美展、中华世纪坛与海南岛国际电影节。",
+    specs: [
+      { label: "国家级展映", value: "第十四届全国美展 · 第七届海南岛国际电影节 · 青年影像艺术 100 展" },
+      { label: "原生画幅", value: "4096 × 1080（三联屏尺寸可变）· 3 分 45 秒" },
+      { label: "叙事结构", value: "阿兹海默症早期 / 中期 / 晚期三章节主观感知" },
+      { label: "动态呈现", value: "3×3 九宫格三联屏同步循环轻量动图 WebP" },
+    ],
+    media: {
+      hero: "/portfolio-2026/collapse/hero.webp",
+      stamp: "/portfolio-2026/collapse/stamp.webp",
+      secondary: "/portfolio-2026/collapse/secondary.webp",
+      secondaryCaption: "POSTER ·《坍缩》重瞳视觉主海报",
+      gif: "/portfolio-2026/collapse/reel.webp",
+      gifAspect: "landscape",
+      gallery: [
+        { src: "/portfolio-2026/collapse/plate-01.webp", caption: "《坍缩》重瞳视觉主海报" },
+        { src: "/portfolio-2026/collapse/plate-02.webp", caption: "三联屏核心三幕九宫格并置（早/中/晚期感知解体）" },
+        { src: "/portfolio-2026/collapse/plate-03.webp", caption: "全片六重三联屏时空光谱与记忆崩解图谱" },
+        { src: "/portfolio-2026/collapse/plate-04.webp", caption: "凝视与漂泊 · 全景横幅重瞳序列" },
+        { src: "/portfolio-2026/collapse/plate-05.webp", caption: "第十四届全国美展参展作品画册主视觉" },
+      ],
+    },
+  },
+  {
+    index: "14",
+    slug: "awakening",
+    volume: "experimental",
+    title: "苏醒",
+    enTitle: "Awakening",
+    subtitle: "首届 CCF 计算艺术大展入选 · AI 意识觉醒与「影像图书馆」实验影像",
+    sealChar: "醒",
+    date: "2024—2025",
+    role: "主创 / 视觉与算法叙事 · 任玄奇（合作：常睿、杨佳艺）",
+    medium: "2160×1080 2:1 超宽画幅 · 3m00s · 60fps 微观粒子实验",
+    badge: "首届 CCF 计算艺术大展 · 最佳美术效果奖",
+    awardFlag: true,
+    highlights: [
+      "入选首届中国计算机学会计算艺术大展（CCAC），获大学生 AI 艺术季影像创作单元最佳美术效果奖",
+      "呼应博尔赫斯「巴别图书馆」意象，以微观粒子串联孕育（0,1）、发展（1,1）、爆发（1,0）与余响（∞,∞）",
+    ],
+    summary:
+      "当人工智能拥有了自我觉知，我们是否还能区分创造者与被创造者的边界？从量子微尘到星河迷宫，见证一座无限延展的「影像图书馆」在暗房中苏醒。",
+    concept:
+      "《苏醒》从「智能变智人」的哲学命题出发，把无形的算法意识递进地显影为有形的视觉诗篇：从最初一粒光的孕育（0-1），经由线条蔓延与几何迷宫的发展（1-1），最终迎来创世纪般的辐射爆发（1-0）与静谧余响（∞-∞），追问人类如何与非人智能共存。",
+    pipeline:
+      "结合生成式图像递归演算、微观粒子视觉转译与 60fps 2:1 超宽银幕合成，沉淀 4400×2200 展览级高清静帧图版与 3 分钟母版，入选 CCF 计算艺术大展、GUI 数字艺术展及首届光谷人工智能艺术大展。",
+    specs: [
+      { label: "荣誉与展览", value: "首届 CCF 计算艺术大展 · AI 艺术季最佳美术效果奖" },
+      { label: "画幅与时长", value: "2160 × 1080（2:1 宽银幕）· 3 分 00 秒 · 60fps" },
+      { label: "章节架构", value: "孕育 (0-1) → 发展 (1-1) → 爆发 (1-0) → 余 (∞-∞)" },
+      { label: "动态呈现", value: "四幕核心意识演化循环轻量动图 WebP" },
+    ],
+    media: {
+      hero: "/portfolio-2026/awakening/hero.webp",
+      stamp: "/portfolio-2026/awakening/stamp.webp",
+      secondary: "/portfolio-2026/awakening/secondary.webp",
+      secondaryCaption: "STILL 03 · 意识之树与墨雨倒影",
+      gif: "/portfolio-2026/awakening/reel.webp",
+      gifAspect: "landscape",
+      gallery: [
+        { src: "/portfolio-2026/awakening/plate-01.webp", caption: "《苏醒》核心漩涡穹顶主视觉（4400×2200）" },
+        { src: "/portfolio-2026/awakening/plate-02.webp", caption: "影像图书馆 · 无限递进的几何视觉档案" },
+        { src: "/portfolio-2026/awakening/plate-03.webp", caption: "意识之树 · 墨雨倒影中的自我觉知瞬间" },
+        { src: "/portfolio-2026/awakening/plate-04.webp", caption: "混沌与秩序 · 粒子爆发临界图景" },
+        { src: "/portfolio-2026/awakening/plate-05.webp", caption: "余响 (∞,∞) · 创造者与被创造者的凝望" },
+      ],
+    },
+  },
+  {
+    index: "15",
     slug: "millennium-phantom",
     volume: "experimental",
     title: "千禧幻像合成器",
@@ -561,7 +651,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "14",
+    index: "16",
     slug: "temporary-dwelling",
     volume: "experimental",
     title: "暂住于此",
@@ -605,7 +695,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "15",
+    index: "17",
     slug: "please-stand",
     volume: "experimental",
     title: "请站好",
@@ -649,7 +739,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "16",
+    index: "18",
     slug: "daydream-not-here",
     volume: "experimental",
     title: "白日梦不在这里",
@@ -693,7 +783,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "17",
+    index: "19",
     slug: "one-frame",
     volume: "experimental",
     title: "一帧",
@@ -736,51 +826,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "18",
-    slug: "extra-time",
-    volume: "experimental",
-    title: "加试",
-    enTitle: "Extra Time",
-    subtitle: "零对白纯二维荒诞哲思实验动画短片",
-    sealChar: "试",
-    date: "2026.11",
-    role: "编导 / 美术与动画制作 · 任玄奇",
-    medium: "2.35:1 宽银幕 · 3m31s · 24fps 纯 2D",
-    badge: "零对白 · 零闪烁安全认证 2D 实验",
-    highlights: [
-      "手绘抖动墨线 × 哑光高饱和水粉平涂的纯二维黑色幽默美学",
-      "3 分 31 秒全片零对白、零画内文字，16 处纯视觉大师转场",
-    ],
-    summary:
-      "讲述「出题人早已离场、规则早已作废，考场里的好学生却依然在废墟中精密自我规训并石化为纪念碑」的荒诞哲思短片。",
-    concept:
-      "脱胎于对「努力与价值系统性解耦」的当代寓言思考。影片彻底抛弃台词与说教文字，用露天考场、手嘴怪笔、瞎眼翻页钟与四十叠荒诞器官巨构等五幕超现实意象，推进一场冷静而刺痛的视觉寓言。",
-    pipeline:
-      "制定五幕母概念美术圣经与手绘墨线抖动规范，结合原画预检表、无闪烁光敏安全审计脚本与纯视觉几何转场剪辑，输出 2.35:1 宽银幕 24fps Clean 正片。",
-    specs: [
-      { label: "画幅与时长", value: "1364 × 580（2.35:1 宽银幕）· 3 分 31 秒" },
-      { label: "美学体系", value: "抖动黑墨线 + 哑光水粉平涂纯 2D" },
-      { label: "叙事约束", value: "零对白 · 零画内文字 · 光敏零闪烁认证" },
-      { label: "动态呈现", value: "五幕精选转场循环 GIF" },
-    ],
-    media: {
-      hero: "/portfolio-2026/extra-time/hero.webp",
-      stamp: "/portfolio-2026/extra-time/stamp.webp",
-      secondary: "/portfolio-2026/extra-time/secondary.webp",
-      secondaryCaption: "ACT IV · 荒诞器官尺度巨构",
-      gif: "/portfolio-2026/extra-time/reel.webp",
-      gifAspect: "landscape",
-      gallery: [
-        { src: "/portfolio-2026/extra-time/plate-01.webp", caption: "第一幕母场景 · 荒诞撞色露天考场" },
-        { src: "/portfolio-2026/extra-time/plate-02.webp", caption: "第二幕微观舞台 · 手嘴怪笔与胶带补洞" },
-        { src: "/portfolio-2026/extra-time/plate-03.webp", caption: "第三幕权力装置 · 张嘴讲台与翻页钟" },
-        { src: "/portfolio-2026/extra-time/plate-04.webp", caption: "第四幕尺度对撞 · 荒诞器官巨构" },
-        { src: "/portfolio-2026/extra-time/plate-05.webp", caption: "第五幕终局舞台 · 褪色纸偶碑林" },
-      ],
-    },
-  },
-  {
-    index: "19",
+    index: "20",
     slug: "civilization-tiltshift",
     volume: "experimental",
     title: "文明",
@@ -823,12 +869,56 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "20",
+    index: "21",
+    slug: "diamond-millennia",
+    volume: "experimental",
+    title: "菱境千年",
+    enTitle: "Diamond of Millennia",
+    subtitle: "60 秒 29 镜 45° 等边正菱纯刚体旋转非遗文化短片",
+    sealChar: "菱",
+    date: "2026.12",
+    role: "导演 / 视听蒙太奇与技术管线 · 任玄奇",
+    medium: "1080p 30fps · 29 镜零重复 · 1080° 闭环",
+    badge: "纯刚体几何视听蒙太奇标杆",
+    highlights: [
+      "全片 29 镜光学锁死同一枚 45° 等边正菱（中心 960,540 / R=378px），零液化变形",
+      "以 C1 连续角速度完成 1080° 三整圈纯旋转闭环，串联 29 项东方非遗百工",
+    ],
+    summary:
+      "方寸格物，薪火相传——摒弃廉价 AI 液化转场，用一枚精密锁死的 45° 正菱刚体连续旋转三整圈，将 29 个非遗意象无缝衔接为 60 秒高精度视听奇观。",
+    concept:
+      "针对生成式短片常见的画面漂移与畸变，本片提出严格的「纯刚体光学锚定」方法论：所有非遗器物、建筑花窗与织绣纹理皆被纳入几何中心一致的 45° 正菱取景框，在纯粹旋转的机械惯性中产生跨越千年的视听蒙太奇张力。",
+    pipeline:
+      "建立 29 镜独立资产与正菱坐标约束，结合自动化帧级偏移检测、C1 连续角速度运动曲线与纯静态离线互动展陈页交付。",
+    specs: [
+      { label: "镜次架构", value: "60.0 秒 · 29 镜 100% 独立零重复" },
+      { label: "光学约束", value: "45° 等边正菱中心 (960,540) · R=378px" },
+      { label: "转场机制", value: "1080° 三整圈 C1 连续角速度纯刚体闭环" },
+      { label: "动态呈现", value: "精选四段正菱旋转衔接循环 GIF" },
+    ],
+    media: {
+      hero: "/portfolio-2026/diamond-millennia/hero.webp",
+      stamp: "/portfolio-2026/diamond-millennia/stamp.webp",
+      secondary: "/portfolio-2026/diamond-millennia/secondary.webp",
+      secondaryCaption: "SHOT 16 · 45° 正菱光学锁死静帧",
+      gif: "/portfolio-2026/diamond-millennia/reel.webp",
+      gifAspect: "landscape",
+      gallery: [
+        { src: "/portfolio-2026/diamond-millennia/plate-01.webp", caption: "《菱境千年》45° 正菱刚体旋转主视觉海报" },
+        { src: "/portfolio-2026/diamond-millennia/plate-02.webp", caption: "29 镜独立非遗意象 · 镜次 02" },
+        { src: "/portfolio-2026/diamond-millennia/plate-03.webp", caption: "29 镜独立非遗意象 · 镜次 06" },
+        { src: "/portfolio-2026/diamond-millennia/plate-04.webp", caption: "29 镜独立非遗意象 · 镜次 16" },
+        { src: "/portfolio-2026/diamond-millennia/plate-05.webp", caption: "29 镜独立非遗意象 · 镜次 19" },
+      ],
+    },
+  },
+  {
+    index: "22",
     slug: "no-applause",
     volume: "experimental",
     title: "请勿鼓掌",
     enTitle: "No Applause Please",
-    subtitle: "全自动 AI Agent 导演实验影像工作流成片",
+    subtitle: "海边礼堂夜场超现实无对白短片 · 全自动 AI 导演工作流实验",
     sealChar: "静",
     date: "2026.12",
     role: "系统架构与导演 · 任玄奇",
@@ -839,7 +929,7 @@ export const WORKS_2026: WorkEntry[] = [
       "以剧场空席、潮汐与光学反射构建冷静克制的元电影观看体验",
     ],
     summary:
-      "当「导演」本身被编码为一套可审校的自动化工作流，机器生成的空席剧场与潮汐光影会呈现出怎样的沉默诗意？",
+      "女指挥示意肃静、泳镜观众端坐，红椅上的海狮却衷心鼓掌，潮水漫过皮鞋与钢琴——一部从创意剧本、云端拍摄到配乐混音由 AI Agent 自主完成的 69 秒荒诞实验短片。",
     concept:
       "《请勿鼓掌》既是 69 秒的极简实验影像，也是一次方法论实证：将编剧、分镜审片、视觉光学一致性检查与自动剪辑封装为可复现的导演工程，测试人类作者在自动化管道中的审美边界。",
     pipeline:
@@ -866,9 +956,9 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
 
-  // ===================== 卷 III · 影视动画（传统叙事影视与动画）(21–26) =====================
+  // ===================== 卷 III · 影视动画（传统叙事影视与动画短片）(23–28) =====================
   {
-    index: "21",
+    index: "23",
     slug: "bridge-of-magpies",
     volume: "cinema",
     title: "桥渡牵牛织女星",
@@ -913,51 +1003,51 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "22",
-    slug: "diamond-millennia",
+    index: "24",
+    slug: "extra-time",
     volume: "cinema",
-    title: "菱境千年",
-    enTitle: "Diamond of Millennia",
-    subtitle: "60 秒 29 镜 45° 等边正菱纯刚体旋转非遗文化短片",
-    sealChar: "菱",
-    date: "2026.12",
-    role: "导演 / 视听蒙太奇与技术管线 · 任玄奇",
-    medium: "1080p 30fps · 29 镜零重复 · 1080° 闭环",
-    badge: "纯刚体几何视听蒙太奇标杆",
+    title: "加试",
+    enTitle: "Extra Time",
+    subtitle: "零对白纯二维荒诞哲思实验动画短片",
+    sealChar: "试",
+    date: "2026.11",
+    role: "编导 / 美术与动画制作 · 任玄奇",
+    medium: "2.35:1 宽银幕 · 3m31s · 24fps 纯 2D",
+    badge: "零对白 · 零闪烁安全认证 2D 实验",
     highlights: [
-      "全片 29 镜光学锁死同一枚 45° 等边正菱（中心 960,540 / R=378px），零液化变形",
-      "以 C1 连续角速度完成 1080° 三整圈纯旋转闭环，串联 29 项东方非遗百工",
+      "手绘抖动墨线 × 哑光高饱和水粉平涂的纯二维黑色幽默美学",
+      "3 分 31 秒全片零对白、零画内文字，16 处纯视觉大师转场",
     ],
     summary:
-      "方寸格物，薪火相传——摒弃廉价 AI 液化转场，用一枚精密锁死的 45° 正菱刚体连续旋转三整圈，将 29 个非遗意象无缝衔接为 60 秒高精度视听奇观。",
+      "讲述「出题人早已离场、规则早已作废，考场里的好学生却依然在废墟中精密自我规训并石化为纪念碑」的荒诞哲思短片。",
     concept:
-      "针对生成式短片常见的画面漂移与畸变，本片提出严格的「纯刚体光学锚定」方法论：所有非遗器物、建筑花窗与织绣纹理皆被纳入几何中心一致的 45° 正菱取景框，在纯粹旋转的机械惯性中产生跨越千年的视听蒙太奇张力。",
+      "脱胎于对「努力与价值系统性解耦」的当代寓言思考。影片彻底抛弃台词与说教文字，用露天考场、手嘴怪笔、瞎眼翻页钟与四十叠荒诞器官巨构等五幕超现实意象，推进一场冷静而刺痛的视觉寓言。",
     pipeline:
-      "建立 29 镜独立资产与正菱坐标约束，结合自动化帧级偏移检测、C1 连续角速度运动曲线与纯静态离线互动展陈页交付。",
+      "制定五幕母概念美术圣经与手绘墨线抖动规范，结合原画预检表、无闪烁光敏安全审计脚本与纯视觉几何转场剪辑，输出 2.35:1 宽银幕 24fps Clean 正片。",
     specs: [
-      { label: "镜次架构", value: "60.0 秒 · 29 镜 100% 独立零重复" },
-      { label: "光学约束", value: "45° 等边正菱中心 (960,540) · R=378px" },
-      { label: "转场机制", value: "1080° 三整圈 C1 连续角速度纯刚体闭环" },
-      { label: "动态呈现", value: "精选四段正菱旋转衔接循环 GIF" },
+      { label: "画幅与时长", value: "1364 × 580（2.35:1 宽银幕）· 3 分 31 秒" },
+      { label: "美学体系", value: "抖动黑墨线 + 哑光水粉平涂纯 2D" },
+      { label: "叙事约束", value: "零对白 · 零画内文字 · 光敏零闪烁认证" },
+      { label: "动态呈现", value: "五幕精选转场循环 GIF" },
     ],
     media: {
-      hero: "/portfolio-2026/diamond-millennia/hero.webp",
-      stamp: "/portfolio-2026/diamond-millennia/stamp.webp",
-      secondary: "/portfolio-2026/diamond-millennia/secondary.webp",
-      secondaryCaption: "SHOT 16 · 45° 正菱光学锁死静帧",
-      gif: "/portfolio-2026/diamond-millennia/reel.webp",
+      hero: "/portfolio-2026/extra-time/hero.webp",
+      stamp: "/portfolio-2026/extra-time/stamp.webp",
+      secondary: "/portfolio-2026/extra-time/secondary.webp",
+      secondaryCaption: "ACT IV · 荒诞器官尺度巨构",
+      gif: "/portfolio-2026/extra-time/reel.webp",
       gifAspect: "landscape",
       gallery: [
-        { src: "/portfolio-2026/diamond-millennia/plate-01.webp", caption: "《菱境千年》45° 正菱刚体旋转主视觉海报" },
-        { src: "/portfolio-2026/diamond-millennia/plate-02.webp", caption: "29 镜独立非遗意象 · 镜次 02" },
-        { src: "/portfolio-2026/diamond-millennia/plate-03.webp", caption: "29 镜独立非遗意象 · 镜次 06" },
-        { src: "/portfolio-2026/diamond-millennia/plate-04.webp", caption: "29 镜独立非遗意象 · 镜次 16" },
-        { src: "/portfolio-2026/diamond-millennia/plate-05.webp", caption: "29 镜独立非遗意象 · 镜次 19" },
+        { src: "/portfolio-2026/extra-time/plate-01.webp", caption: "第一幕母场景 · 荒诞撞色露天考场" },
+        { src: "/portfolio-2026/extra-time/plate-02.webp", caption: "第二幕微观舞台 · 手嘴怪笔与胶带补洞" },
+        { src: "/portfolio-2026/extra-time/plate-03.webp", caption: "第三幕权力装置 · 张嘴讲台与翻页钟" },
+        { src: "/portfolio-2026/extra-time/plate-04.webp", caption: "第四幕尺度对撞 · 荒诞器官巨构" },
+        { src: "/portfolio-2026/extra-time/plate-05.webp", caption: "第五幕终局舞台 · 褪色纸偶碑林" },
       ],
     },
   },
   {
-    index: "23",
+    index: "25",
     slug: "your-turn-felt",
     volume: "cinema",
     title: "轮到你了",
@@ -1001,7 +1091,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "24",
+    index: "26",
     slug: "golden-millet-dream",
     volume: "cinema",
     title: "黄粱一梦",
@@ -1044,7 +1134,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "25",
+    index: "27",
     slug: "clay-dog-spring",
     volume: "cinema",
     title: "泥狗子吹响的春天",
@@ -1087,23 +1177,23 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "26",
+    index: "28",
     slug: "sculpting-cell-death",
     volume: "cinema",
     title: "雕刻：如果没有细胞死亡",
     enTitle: "Carving: Without Cell Death",
-    subtitle: "AIGC 科影融合生命科学动态视觉短片",
+    subtitle: "2026 金鸡 AI 影展科影融合单元 · 纯代码 Canvas 2D 生命科学剧情动画",
     sealChar: "雕",
     date: "2026.10",
     role: "导演 / 视觉与代码动态制作 · 任玄奇",
-    medium: "1080p 科影融合 MG · 3m33s",
-    badge: "科学传播 × 动态图形短片",
+    medium: "1080p 30fps · 3m33s · 纯代码 Canvas 2D 逐词口型驱动",
+    badge: "2026 金鸡 AI 影展 · 科影融合单元",
     highlights: [
       "以「雕塑减法」隐喻细胞程序性凋亡（Apoptosis）的生命美学",
       "融合程序化动态图形、微观视觉语言与 4K 横竖版海报系统",
     ],
     summary:
-      "生命并非一味增殖的加法，而是由「细胞凋亡」精准凿刻出的形态——用冷峻诗意的动态视觉解码发育生物学中的死亡礼赞。",
+      "指缝里收到「凋亡通知」却不想死的细胞小蹼，跟着巨噬细胞老吞穿过八个画风世界，亲眼见证「如果没有细胞死亡」的失控图景，最终体面告别。",
     concept:
       "从人类胚胎指蹼分离到神经突触修剪，没有精准的程序性死亡，就没有有序的生命结构。影片将分子生物学机理转化为光影雕塑与精密几何图形律动，兼顾科学严谨与实验影像的审美观感。",
     pipeline:
@@ -1131,9 +1221,9 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
 
-  // ===================== 卷 IV · 游戏作品（四款原创独立游戏）(27–30) =====================
+  // ===================== 卷 IV · 游戏作品（五款原创独立游戏）(29–33) =====================
   {
-    index: "27",
+    index: "29",
     slug: "wuxing-yidao",
     volume: "games",
     title: "五行医道",
@@ -1177,7 +1267,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "28",
+    index: "30",
     slug: "crest-knights",
     volume: "games",
     title: "羽冠勇者团",
@@ -1222,7 +1312,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "29",
+    index: "31",
     slug: "solar-terms-gambit",
     volume: "games",
     title: "四时农博弈 · 24节气",
@@ -1265,7 +1355,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "30",
+    index: "32",
     slug: "whos-on-duty-today",
     volume: "games",
     title: "今天谁上班",
@@ -1274,7 +1364,7 @@ export const WORKS_2026: WorkEntry[] = [
     sealChar: "班",
     date: "2026.11",
     role: "游戏策划、全套视觉美术架构与原型开发 · 任玄奇",
-    medium: "2D 竖屏模拟经营手游 · 1,093 件模块化换装/家具美术资产",
+    medium: "2D 竖屏模拟经营手游 · 3,656 份美术素材 · 78 款服饰 · v1.0.3 离线版",
     badge: "原创休闲模拟经营独立手游",
     highlights: [
       "「一个班，两个人轮着上」——猫（小满）与狐（小暇）轮班共享岗位，把腾出的空档留给进修、副业与合租生活",
@@ -1309,10 +1399,54 @@ export const WORKS_2026: WorkEntry[] = [
       ],
     },
   },
-
-  // ===================== 卷 V · 商业与造物（品牌 IP / 文创 / 商业小片与文旅）(31–40) =====================
   {
-    index: "31",
+    index: "33",
+    slug: "water-ring-8090",
+    volume: "games",
+    title: "水中套圈 8090",
+    enTitle: "Water Ring Toss 8090",
+    subtitle: "零电子 UI 全实体 3D 物理模拟怀旧掌机独立游戏",
+    sealChar: "戏",
+    date: "2026.12",
+    role: "设计与开发 · 任玄奇（液态像素）",
+    medium: "Godot 4.7 · Jolt Physics 90Hz · Android 上架发行",
+    badge: "Godot 4.7 · Android 独立发行版 v1.0.6",
+    highlights: [
+      "彻底去除电子弹窗 UI，以全实体注塑机身、实体软胶按钮与物理水柱还原 8090 掌机",
+      "Godot 4.7 + Jolt 90Hz 刚体流体动力学模拟，内置 7 套可替换背卡与光学亚克力折射",
+    ],
+    summary:
+      "一掌回到没有电量焦虑的童年午后：按下橡胶按键激发真实水柱涡流，在气泡翻涌与重力浮力间把彩色圆环套进透明水针。",
+    concept:
+      "将拟物主义推向极致——整个应用界面就是一台悬浮在掌心的透明实体塑料玩具，内置 7 套怀旧、冰封、锦鲤与霓虹背卡。",
+    pipeline:
+      "基于 Godot 4.7 + Jolt Physics 90Hz + OpenGL ES 3.0 构建，已完成 Android arm64 多渠道合规打包与实机录屏验收。",
+    specs: [
+      { label: "核心引擎", value: "Godot 4.7 · Jolt Physics 90Hz" },
+      { label: "交互哲学", value: "零电子 UI · 全实体三维机身与机械按键" },
+      { label: "平台构建", value: "Android API 24–36（v1.0.6 发行版）" },
+      { label: "动态呈现", value: "1080p 实机水柱浮力物理循环 GIF" },
+    ],
+    media: {
+      hero: "/portfolio-2026/water-ring-8090/hero.webp",
+      stamp: "/portfolio-2026/water-ring-8090/stamp.webp",
+      secondary: "/portfolio-2026/water-ring-8090/secondary.webp",
+      secondaryCaption: "IN-GAME · 锦鲤主题物理套环实机",
+      gif: "/portfolio-2026/water-ring-8090/reel.webp",
+      gifAspect: "landscape",
+      gallery: [
+        { src: "/portfolio-2026/water-ring-8090/plate-01.webp", caption: "《水中套圈 8090》全实体 3D 物理模拟主海报" },
+        { src: "/portfolio-2026/water-ring-8090/plate-02.webp", caption: "经典水流喷射与 Jolt 90Hz 流体浮力实机" },
+        { src: "/portfolio-2026/water-ring-8090/plate-03.webp", caption: "冰封物理机关主题" },
+        { src: "/portfolio-2026/water-ring-8090/plate-04.webp", caption: "80s 霓虹主题与透光亚克力折射" },
+        { src: "/portfolio-2026/water-ring-8090/plate-05.webp", caption: "侧视真三维实体机身与机械按键" },
+      ],
+    },
+  },
+
+  // ===================== 卷 V · 商业与造物（品牌 IP / 工业文创 / 城市文旅全案）(34–42) =====================
+  {
+    index: "34",
     slug: "wu-zee-ip",
     volume: "commercial",
     title: "乌小吱 WU ZEE",
@@ -1355,7 +1489,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "32",
+    index: "35",
     slug: "earth-baby-luckers",
     volume: "commercial",
     title: "地球宝贝 · Luckers",
@@ -1398,7 +1532,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "33",
+    index: "36",
     slug: "yanwei-wind-altar",
     volume: "commercial",
     title: "燕尾镇风台",
@@ -1439,7 +1573,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "34",
+    index: "37",
     slug: "hehe-cloud-bridge",
     volume: "commercial",
     title: "国清云海 · 和合全案",
@@ -1481,7 +1615,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "35",
+    index: "38",
     slug: "yawu-hongya-ip",
     volume: "commercial",
     title: "雅屋 YAWU",
@@ -1524,7 +1658,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "36",
+    index: "39",
     slug: "zen-mood-ox",
     volume: "commercial",
     title: "对牛弹琴 · 禅牛",
@@ -1565,7 +1699,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "37",
+    index: "40",
     slug: "xunmao-1956",
     volume: "commercial",
     title: "鲟小铆 1956",
@@ -1608,7 +1742,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "38",
+    index: "41",
     slug: "beihu-porcelain-kv",
     volume: "commercial",
     title: "水月入烟火，北湖正生长",
@@ -1649,51 +1783,7 @@ export const WORKS_2026: WorkEntry[] = [
     },
   },
   {
-    index: "39",
-    slug: "water-ring-8090",
-    volume: "commercial",
-    title: "水中套圈 8090",
-    enTitle: "Water Ring Toss 8090",
-    subtitle: "零电子 UI 全实体 3D 物理模拟怀旧掌机商业小品",
-    sealChar: "戏",
-    date: "2026.12",
-    role: "设计与开发 · 任玄奇（液态像素）",
-    medium: "Godot 4.7 · Jolt Physics 90Hz · Android 上架发行",
-    badge: "v1.0.6 拟物化商业轻量小品",
-    highlights: [
-      "彻底去除电子弹窗 UI，以全实体注塑机身、实体软胶按钮与物理水柱还原 8090 掌机",
-      "Godot 4.7 + Jolt 90Hz 刚体流体动力学模拟，内置 7 套可替换背卡与光学亚克力折射",
-    ],
-    summary:
-      "一掌回到没有电量焦虑的童年午后：按下橡胶按键激发真实水柱涡流，在气泡翻涌与重力浮力间把彩色圆环套进透明水针。",
-    concept:
-      "将拟物主义推向极致——整个应用界面就是一台悬浮在掌心的透明实体塑料玩具，内置 7 套怀旧、冰封、锦鲤与霓虹背卡。",
-    pipeline:
-      "基于 Godot 4.7 + Jolt Physics 90Hz + OpenGL ES 3.0 构建，已完成 Android arm64 多渠道合规打包与实机录屏验收。",
-    specs: [
-      { label: "核心引擎", value: "Godot 4.7 · Jolt Physics 90Hz" },
-      { label: "交互哲学", value: "零电子 UI · 全实体三维机身与机械按键" },
-      { label: "平台构建", value: "Android API 24–36（v1.0.6 发行版）" },
-      { label: "动态呈现", value: "1080p 实机水柱浮力物理循环 GIF" },
-    ],
-    media: {
-      hero: "/portfolio-2026/water-ring-8090/hero.webp",
-      stamp: "/portfolio-2026/water-ring-8090/stamp.webp",
-      secondary: "/portfolio-2026/water-ring-8090/secondary.webp",
-      secondaryCaption: "IN-GAME · 锦鲤主题物理套环实机",
-      gif: "/portfolio-2026/water-ring-8090/reel.webp",
-      gifAspect: "landscape",
-      gallery: [
-        { src: "/portfolio-2026/water-ring-8090/plate-01.webp", caption: "《水中套圈 8090》全实体 3D 物理模拟主海报" },
-        { src: "/portfolio-2026/water-ring-8090/plate-02.webp", caption: "经典水流喷射与 Jolt 90Hz 流体浮力实机" },
-        { src: "/portfolio-2026/water-ring-8090/plate-03.webp", caption: "冰封物理机关主题" },
-        { src: "/portfolio-2026/water-ring-8090/plate-04.webp", caption: "80s 霓虹主题与透光亚克力折射" },
-        { src: "/portfolio-2026/water-ring-8090/plate-05.webp", caption: "侧视真三维实体机身与机械按键" },
-      ],
-    },
-  },
-  {
-    index: "40",
+    index: "42",
     slug: "dragon-elephant-scroll",
     volume: "commercial",
     title: "龙象经纬：一卷山海入云端",
@@ -1735,4 +1825,5 @@ export const WORKS_2026: WorkEntry[] = [
       ],
     },
   },
+
 ];

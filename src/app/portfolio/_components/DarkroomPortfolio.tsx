@@ -372,7 +372,7 @@ export function DarkroomPortfolio({
             </span>
             <div className="dr-brand-copy">
               <span className="dr-brand-title">任玄奇作品集</span>
-              <span className="dr-brand-sub">FOLIO · 2025–2027</span>
+              <span className="dr-brand-sub">FOLIO · 2023–2027</span>
             </div>
           </button>
           <Link href="/" prefetch={false} className="dr-studio-back">
