@@ -10,6 +10,7 @@ import type {
   WorkEntry,
 } from "@/data/portfolio2026";
 import type { LightboxPlate } from "./DarkroomLightbox";
+import { ProgressiveReelImage } from "./ProgressiveReelImage";
 
 export type DrawerMode = "work" | "catalog" | "profile";
 
@@ -164,18 +165,22 @@ export function DossierDrawer({
 
               <div className="dx-clue-thread" />
 
-              {/* Primary Media Theater: Looping GIF or High-Res Hero */}
+              {/* Primary Media Theater: Instant Still + Lightweight Looping Animated WebP */}
               <div className="dx-gif-stage">
-                <img
-                  src={work.media.gif ?? work.media.hero}
+                <ProgressiveReelImage
+                  heroSrc={work.media.hero}
+                  motionSrc={work.media.gif}
+                  showMotion={Boolean(work.media.gif)}
                   alt={work.title}
+                  contain
+                  className=""
                   onClick={() => onOpenLightbox(workPlates, 0)}
                   style={{ cursor: "zoom-in" }}
                 />
                 <div className="dx-gif-bar">
                   <span>
                     {work.media.gif
-                      ? "◆ 多镜循环 GIF 实录 · 点击放大检视"
+                      ? "◆ 多镜循环动态实录 · 点击放大检视"
                       : "◆ 高清展陈母版 · 点击放大检视"}
                   </span>
                   <span>{work.medium}</span>
@@ -343,6 +348,7 @@ export function DossierDrawer({
                         alt={item.title}
                         className="dx-cat-thumb"
                         loading="lazy"
+                        decoding="async"
                       />
                       <div>
                         <div className="dx-cat-title">

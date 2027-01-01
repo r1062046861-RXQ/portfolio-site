@@ -35,7 +35,7 @@ export const WORKS_2026: WorkEntry[] = [
       stamp: "/portfolio-2026/one-sqm-weather-vr/stamp.webp",
       secondary: "/portfolio-2026/one-sqm-weather-vr/secondary.webp",
       secondaryCaption: "VR POV · 手绘棉纸折纸双手与手摇轮",
-      gif: "/portfolio-2026/one-sqm-weather-vr/reel.gif",
+      gif: "/portfolio-2026/one-sqm-weather-vr/reel.webp",
       gifAspect: "landscape",
       gallery: [
         { src: "/portfolio-2026/one-sqm-weather-vr/plate-01.webp", caption: "《一平方米的天气》VR 实机剧场 2.5K 主视觉" },
@@ -79,7 +79,7 @@ export const WORKS_2026: WorkEntry[] = [
       stamp: "/portfolio-2026/shanhai-popup-book/stamp.webp",
       secondary: "/portfolio-2026/shanhai-popup-book/secondary.webp",
       secondaryCaption: "BEASTS · 四灵兽忠于原著三视图定稿",
-      gif: "/portfolio-2026/shanhai-popup-book/reel.gif",
+      gif: "/portfolio-2026/shanhai-popup-book/reel.webp",
       gifAspect: "landscape",
       gallery: [
         { src: "/portfolio-2026/shanhai-popup-book/plate-01.webp", caption: "《折山叠海，留灯待归》主视觉海报（山海立体志）" },
@@ -123,7 +123,7 @@ export const WORKS_2026: WorkEntry[] = [
       stamp: "/portfolio-2026/astra-ring-360/stamp.webp",
       secondary: "/portfolio-2026/astra-ring-360/secondary.webp",
       secondaryCaption: "292.5° · 钟门与天文星盘环视节点",
-      gif: "/portfolio-2026/astra-ring-360/reel.gif",
+      gif: "/portfolio-2026/astra-ring-360/reel.webp",
       gifAspect: "landscape",
       gallery: [
         { src: "/portfolio-2026/astra-ring-360/plate-01.webp", caption: "000° 环视节点 · 雨镇钟楼与纸艺穹顶" },
@@ -167,7 +167,7 @@ export const WORKS_2026: WorkEntry[] = [
       stamp: "/portfolio-2026/xishan-houqi/stamp.webp",
       secondary: "/portfolio-2026/xishan-houqi/secondary.webp",
       secondaryCaption: "STAGE B1 · 宋绢设色真三维渲染",
-      gif: "/portfolio-2026/xishan-houqi/reel.gif",
+      gif: "/portfolio-2026/xishan-houqi/reel.webp",
       gifAspect: "portrait",
       gallery: [
         { src: "/portfolio-2026/xishan-houqi/plate-01.webp", caption: "五套原生 Blender 三维水墨体系总览（Stage B）" },
@@ -211,7 +211,7 @@ export const WORKS_2026: WorkEntry[] = [
       stamp: "/portfolio-2026/qinying-shadowplay/stamp.webp",
       secondary: "/portfolio-2026/qinying-shadowplay/secondary.webp",
       secondaryCaption: "VIEW C · 真三维关中微缩体素戏台",
-      gif: "/portfolio-2026/qinying-shadowplay/reel.gif",
+      gif: "/portfolio-2026/qinying-shadowplay/reel.webp",
       gifAspect: "landscape",
       gallery: [
         { src: "/portfolio-2026/qinying-shadowplay/plate-01.webp", caption: "视角 A · 满屏白绢亮子《东郭救狼》实时光学投影" },
@@ -255,7 +255,7 @@ export const WORKS_2026: WorkEntry[] = [
       stamp: "/portfolio-2026/seal-of-beijing-axis/stamp.webp",
       secondary: "/portfolio-2026/seal-of-beijing-axis/secondary.webp",
       secondaryCaption: "SEAL 01 · 天坛套色三维视窗",
-      gif: "/portfolio-2026/seal-of-beijing-axis/reel.gif",
+      gif: "/portfolio-2026/seal-of-beijing-axis/reel.webp",
       gifAspect: "landscape",
       gallery: [
         { src: "/portfolio-2026/seal-of-beijing-axis/plate-01.webp", caption: "《印落京华》六面六景空间立方体主视觉" },
@@ -299,7 +299,7 @@ export const WORKS_2026: WorkEntry[] = [
       stamp: "/portfolio-2026/mare-erratum/stamp.webp",
       secondary: "/portfolio-2026/mare-erratum/secondary.webp",
       secondaryCaption: "SPECIMEN · 故宫原卷 × 实时工笔对勘",
-      gif: "/portfolio-2026/mare-erratum/reel.gif",
+      gif: "/portfolio-2026/mare-erratum/reel.webp",
       gifAspect: "landscape",
       gallery: [
         { src: "/portfolio-2026/mare-erratum/plate-01.webp", caption: "《错海生态箱》松烟墨海 16:9 横版主视觉" },
@@ -550,7 +550,7 @@ export const WORKS_2026: WorkEntry[] = [
       stamp: "/portfolio-2026/millennium-phantom/stamp.webp",
       secondary: "/portfolio-2026/millennium-phantom/secondary.webp",
       secondaryCaption: "REEL FRAME · 4:3 千禧显像记忆切片",
-      gif: "/portfolio-2026/millennium-phantom/reel.gif",
+      gif: "/portfolio-2026/millennium-phantom/reel.webp",
       gifAspect: "landscape",
       gallery: [
         { src: "/portfolio-2026/millennium-phantom/plate-01.webp", caption: "千禧幻像合成器 · 关键影像帧 01" },
@@ -593,7 +593,7 @@ export const WORKS_2026: WorkEntry[] = [
       stamp: "/portfolio-2026/temporary-dwelling/stamp.webp",
       secondary: "/portfolio-2026/temporary-dwelling/secondary.webp",
       secondaryCaption: "POSTER · 横版电影主海报（4K）",
-      gif: "/portfolio-2026/temporary-dwelling/reel.gif",
+      gif: "/portfolio-2026/temporary-dwelling/reel.webp",
       gifAspect: "landscape",
       gallery: [
         { src: "/portfolio-2026/temporary-dwelling/plate-01.webp", caption: "横版电影主海报（4K）" },
@@ -637,7 +637,7 @@ export const WORKS_2026: WorkEntry[] = [
       stamp: "/portfolio-2026/please-stand/stamp.webp",
       secondary: "/portfolio-2026/please-stand/secondary.webp",
       secondaryCaption: "EXHIBITION · 二十屏美术馆空间方案",
-      gif: "/portfolio-2026/please-stand/reel.gif",
+      gif: "/portfolio-2026/please-stand/reel.webp",
       gifAspect: "landscape",
       gallery: [
         { src: "/portfolio-2026/please-stand/plate-01.webp", caption: "《请站好》障碍三关跨越瞬间主视觉" },
@@ -681,7 +681,7 @@ export const WORKS_2026: WorkEntry[] = [
       stamp: "/portfolio-2026/daydream-not-here/stamp.webp",
       secondary: "/portfolio-2026/daydream-not-here/secondary.webp",
       secondaryCaption: "CONCEPT C02 · 大留白中的糖果岛",
-      gif: "/portfolio-2026/daydream-not-here/reel.gif",
+      gif: "/portfolio-2026/daydream-not-here/reel.webp",
       gifAspect: "landscape",
       gallery: [
         { src: "/portfolio-2026/daydream-not-here/plate-01.webp", caption: "三角形构图电影主海报" },
@@ -725,7 +725,7 @@ export const WORKS_2026: WorkEntry[] = [
       stamp: "/portfolio-2026/one-frame/stamp.webp",
       secondary: "/portfolio-2026/one-frame/secondary.webp",
       secondaryCaption: "FRAME 03 · 1:1 黑白正负形单帧",
-      gif: "/portfolio-2026/one-frame/reel.gif",
+      gif: "/portfolio-2026/one-frame/reel.webp",
       gifAspect: "square",
       gallery: [
         { src: "/portfolio-2026/one-frame/plate-01.webp", caption: "《一帧》黑白视觉帧 01" },
@@ -768,7 +768,7 @@ export const WORKS_2026: WorkEntry[] = [
       stamp: "/portfolio-2026/extra-time/stamp.webp",
       secondary: "/portfolio-2026/extra-time/secondary.webp",
       secondaryCaption: "ACT IV · 荒诞器官尺度巨构",
-      gif: "/portfolio-2026/extra-time/reel.gif",
+      gif: "/portfolio-2026/extra-time/reel.webp",
       gifAspect: "landscape",
       gallery: [
         { src: "/portfolio-2026/extra-time/plate-01.webp", caption: "第一幕母场景 · 荒诞撞色露天考场" },
@@ -812,7 +812,7 @@ export const WORKS_2026: WorkEntry[] = [
       stamp: "/portfolio-2026/civilization-tiltshift/stamp.webp",
       secondary: "/portfolio-2026/civilization-tiltshift/secondary.webp",
       secondaryCaption: "CONTACT SHEET · 24 格全片印相表",
-      gif: "/portfolio-2026/civilization-tiltshift/reel.gif",
+      gif: "/portfolio-2026/civilization-tiltshift/reel.webp",
       gifAspect: "landscape",
       gallery: [
         { src: "/portfolio-2026/civilization-tiltshift/plate-01.webp", caption: "《文明》v9.0 16:9 移轴微缩主海报" },
@@ -855,7 +855,7 @@ export const WORKS_2026: WorkEntry[] = [
       stamp: "/portfolio-2026/no-applause/stamp.webp",
       secondary: "/portfolio-2026/no-applause/secondary.webp",
       secondaryCaption: "SEAT · 剧场空席与观看关系审校帧",
-      gif: "/portfolio-2026/no-applause/reel.gif",
+      gif: "/portfolio-2026/no-applause/reel.webp",
       gifAspect: "landscape",
       gallery: [
         { src: "/portfolio-2026/no-applause/plate-01.webp", caption: "《请勿鼓掌》全自动 AI 导演影像母帧总览 01" },
@@ -901,7 +901,7 @@ export const WORKS_2026: WorkEntry[] = [
       stamp: "/portfolio-2026/bridge-of-magpies/stamp.webp",
       secondary: "/portfolio-2026/bridge-of-magpies/secondary.webp",
       secondaryCaption: "BJIFF 2026 · 毛毡定格版官方海报",
-      gif: "/portfolio-2026/bridge-of-magpies/reel.gif",
+      gif: "/portfolio-2026/bridge-of-magpies/reel.webp",
       gifAspect: "landscape",
       gallery: [
         { src: "/portfolio-2026/bridge-of-magpies/plate-01.webp", caption: "《桥渡牵牛织女星》毛毡定格版 · 16:9 官方横版海报" },
@@ -945,7 +945,7 @@ export const WORKS_2026: WorkEntry[] = [
       stamp: "/portfolio-2026/diamond-millennia/stamp.webp",
       secondary: "/portfolio-2026/diamond-millennia/secondary.webp",
       secondaryCaption: "SHOT 16 · 45° 正菱光学锁死静帧",
-      gif: "/portfolio-2026/diamond-millennia/reel.gif",
+      gif: "/portfolio-2026/diamond-millennia/reel.webp",
       gifAspect: "landscape",
       gallery: [
         { src: "/portfolio-2026/diamond-millennia/plate-01.webp", caption: "《菱境千年》45° 正菱刚体旋转主视觉海报" },
@@ -989,7 +989,7 @@ export const WORKS_2026: WorkEntry[] = [
       stamp: "/portfolio-2026/your-turn-felt/stamp.webp",
       secondary: "/portfolio-2026/your-turn-felt/secondary.webp",
       secondaryCaption: "KEY 48 · 屋顶与工坊微缩剧照",
-      gif: "/portfolio-2026/your-turn-felt/reel.gif",
+      gif: "/portfolio-2026/your-turn-felt/reel.webp",
       gifAspect: "landscape",
       gallery: [
         { src: "/portfolio-2026/your-turn-felt/plate-01.webp", caption: "《轮到你了》羊毛毡定格核心剧照 01" },
@@ -1033,7 +1033,7 @@ export const WORKS_2026: WorkEntry[] = [
       stamp: "/portfolio-2026/golden-millet-dream/stamp.webp",
       secondary: "/portfolio-2026/golden-millet-dream/secondary.webp",
       secondaryCaption: "FRAME N01 · 邯郸客栈毛毡开场",
-      gif: "/portfolio-2026/golden-millet-dream/reel.gif",
+      gif: "/portfolio-2026/golden-millet-dream/reel.webp",
       gifAspect: "landscape",
       gallery: [
         { src: "/portfolio-2026/golden-millet-dream/plate-01.webp", caption: "《黄粱一梦》16:9 电影横版主视觉" },
@@ -1076,7 +1076,7 @@ export const WORKS_2026: WorkEntry[] = [
       stamp: "/portfolio-2026/clay-dog-spring/stamp.webp",
       secondary: "/portfolio-2026/clay-dog-spring/secondary.webp",
       secondaryCaption: "KEY VISUAL · 孤山泥狗子与山茶",
-      gif: "/portfolio-2026/clay-dog-spring/reel.gif",
+      gif: "/portfolio-2026/clay-dog-spring/reel.webp",
       gifAspect: "landscape",
       gallery: [
         { src: "/portfolio-2026/clay-dog-spring/plate-01.webp", caption: "主视觉封面 · 溱潼会船非遗盛景" },
@@ -1119,7 +1119,7 @@ export const WORKS_2026: WorkEntry[] = [
       stamp: "/portfolio-2026/sculpting-cell-death/stamp.webp",
       secondary: "/portfolio-2026/sculpting-cell-death/secondary.webp",
       secondaryCaption: "STILL 04 · 微观形态减法雕刻",
-      gif: "/portfolio-2026/sculpting-cell-death/reel.gif",
+      gif: "/portfolio-2026/sculpting-cell-death/reel.webp",
       gifAspect: "landscape",
       gallery: [
         { src: "/portfolio-2026/sculpting-cell-death/plate-01.webp", caption: "《雕刻：如果没有细胞死亡》4K 横版海报" },
@@ -1165,7 +1165,7 @@ export const WORKS_2026: WorkEntry[] = [
       stamp: "/portfolio-2026/wuxing-yidao/stamp.webp",
       secondary: "/portfolio-2026/wuxing-yidao/secondary.webp",
       secondaryCaption: "ACT III · 终局病邪实光对决实机",
-      gif: "/portfolio-2026/wuxing-yidao/reel.gif",
+      gif: "/portfolio-2026/wuxing-yidao/reel.webp",
       gifAspect: "landscape",
       gallery: [
         { src: "/portfolio-2026/wuxing-yidao/plate-01.webp", caption: "《五行医道》v1.3.0 · 2.5D WebGL2 提灯实光战斗舞台" },
@@ -1209,7 +1209,7 @@ export const WORKS_2026: WorkEntry[] = [
       stamp: "/portfolio-2026/crest-knights/stamp.webp",
       secondary: "/portfolio-2026/crest-knights/secondary.webp",
       secondaryCaption: "BOSS · 太阳石猫头鹰巨型首领战",
-      gif: "/portfolio-2026/crest-knights/reel.gif",
+      gif: "/portfolio-2026/crest-knights/reel.webp",
       gifAspect: "landscape",
       gallery: [
         { src: "/portfolio-2026/crest-knights/plate-01.webp", caption: "《羽冠勇者团》手绘像素纹章标题与五只玄凤主城" },
@@ -1254,7 +1254,7 @@ export const WORKS_2026: WorkEntry[] = [
       stamp: "/portfolio-2026/solar-terms-gambit/stamp.webp",
       secondary: "/portfolio-2026/solar-terms-gambit/secondary.webp",
       secondaryCaption: "CARDS · 馆藏农具与二十四节气牌组",
-      gif: "/portfolio-2026/solar-terms-gambit/reel.gif",
+      gif: "/portfolio-2026/solar-terms-gambit/reel.webp",
       gifAspect: "landscape",
       gallery: [
         { src: "/portfolio-2026/solar-terms-gambit/plate-01.webp", caption: "《四时农博弈：器顺天时》数字策略卡牌游戏总览 01" },
@@ -1297,7 +1297,7 @@ export const WORKS_2026: WorkEntry[] = [
       stamp: "/portfolio-2026/whos-on-duty-today/stamp.webp",
       secondary: "/portfolio-2026/whos-on-duty-today/secondary.webp",
       secondaryCaption: "UI v1.0.3 · 竖屏游戏主菜单实机",
-      gif: "/portfolio-2026/whos-on-duty-today/reel.gif",
+      gif: "/portfolio-2026/whos-on-duty-today/reel.webp",
       gifAspect: "landscape",
       gallery: [
         { src: "/portfolio-2026/whos-on-duty-today/plate-01.webp", caption: "绘本记忆插画 · 阳台灯笼与月下闲暇咖啡" },
@@ -1344,7 +1344,7 @@ export const WORKS_2026: WorkEntry[] = [
       stamp: "/portfolio-2026/wu-zee-ip/stamp.webp",
       secondary: "/portfolio-2026/wu-zee-ip/secondary.webp",
       secondaryCaption: "HERO 4K · 动感鲜脆破圈姿态",
-      gif: "/portfolio-2026/wu-zee-ip/reel.gif",
+      gif: "/portfolio-2026/wu-zee-ip/reel.webp",
       gifAspect: "landscape",
       gallery: [
         { src: "/portfolio-2026/wu-zee-ip/plate-01.webp", caption: "乌小吱（WU ZEE）品牌主视觉 KV（Blender 4K）" },
@@ -1387,7 +1387,7 @@ export const WORKS_2026: WorkEntry[] = [
       stamp: "/portfolio-2026/earth-baby-luckers/stamp.webp",
       secondary: "/portfolio-2026/earth-baby-luckers/secondary.webp",
       secondaryCaption: "CYCLES · 22cm 毛绒旗舰实机渲染",
-      gif: "/portfolio-2026/earth-baby-luckers/reel.gif",
+      gif: "/portfolio-2026/earth-baby-luckers/reel.webp",
       gifAspect: "square",
       gallery: [
         { src: "/portfolio-2026/earth-baby-luckers/plate-01.webp", caption: "Luckers 地球宝贝 · Hero 主视觉与品牌宣言" },
@@ -1513,7 +1513,7 @@ export const WORKS_2026: WorkEntry[] = [
       stamp: "/portfolio-2026/yawu-hongya-ip/stamp.webp",
       secondary: "/portfolio-2026/yawu-hongya-ip/secondary.webp",
       secondaryCaption: "BLINDBOX · 四季换冠盲盒系列",
-      gif: "/portfolio-2026/yawu-hongya-ip/reel.gif",
+      gif: "/portfolio-2026/yawu-hongya-ip/reel.webp",
       gifAspect: "landscape",
       gallery: [
         { src: "/portfolio-2026/yawu-hongya-ip/plate-01.webp", caption: "洪雅城市 IP《雅屋 YAWU》正面标准 4K 渲染" },
@@ -1597,7 +1597,7 @@ export const WORKS_2026: WorkEntry[] = [
       stamp: "/portfolio-2026/xunmao-1956/stamp.webp",
       secondary: "/portfolio-2026/xunmao-1956/secondary.webp",
       secondaryCaption: "JOINTS · 机械球节与骨板结构解剖",
-      gif: "/portfolio-2026/xunmao-1956/reel.gif",
+      gif: "/portfolio-2026/xunmao-1956/reel.webp",
       gifAspect: "landscape",
       gallery: [
         { src: "/portfolio-2026/xunmao-1956/plate-01.webp", caption: "《鲟小铆 XUNMAO 1956》3D 英雄视角主视觉" },
@@ -1681,7 +1681,7 @@ export const WORKS_2026: WorkEntry[] = [
       stamp: "/portfolio-2026/water-ring-8090/stamp.webp",
       secondary: "/portfolio-2026/water-ring-8090/secondary.webp",
       secondaryCaption: "IN-GAME · 锦鲤主题物理套环实机",
-      gif: "/portfolio-2026/water-ring-8090/reel.gif",
+      gif: "/portfolio-2026/water-ring-8090/reel.webp",
       gifAspect: "landscape",
       gallery: [
         { src: "/portfolio-2026/water-ring-8090/plate-01.webp", caption: "《水中套圈 8090》全实体 3D 物理模拟主海报" },
@@ -1725,7 +1725,7 @@ export const WORKS_2026: WorkEntry[] = [
       stamp: "/portfolio-2026/dragon-elephant-scroll/stamp.webp",
       secondary: "/portfolio-2026/dragon-elephant-scroll/secondary.webp",
       secondaryCaption: "FRAME C01 · 立体手账开启首帧",
-      gif: "/portfolio-2026/dragon-elephant-scroll/reel.gif",
+      gif: "/portfolio-2026/dragon-elephant-scroll/reel.webp",
       gifAspect: "landscape",
       gallery: [
         { src: "/portfolio-2026/dragon-elephant-scroll/plate-01.webp", caption: "《龙象经纬》羊毛毡立体山海收卷主图" },

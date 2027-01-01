@@ -5,6 +5,10 @@ import { ArrowLeft, ArrowRight } from "lucide-react";
 import { useState } from "react";
 import type { VolumeMeta, WorkEntry } from "@/data/portfolio2026";
 import { DarkroomLightbox, type LightboxPlate } from "./DarkroomLightbox";
+import {
+  ProgressiveReelImage,
+  type ReelLoadStatus,
+} from "./ProgressiveReelImage";
 
 interface WorkArchivePageProps {
   work: WorkEntry;
@@ -20,17 +24,17 @@ export function WorkArchivePage({
   next,
 }: WorkArchivePageProps) {
   const [showGif, setShowGif] = useState(true);
+  const [reelStatus, setReelStatus] = useState<ReelLoadStatus>("still");
   const [lightboxIdx, setLightboxIdx] = useState<number | null>(null);
 
   const plates: LightboxPlate[] = [
     ...(work.media.gif
-      ? [{ src: work.media.gif, caption: `${work.title} · 循环动态实录 GIF`, isGif: true }]
+      ? [{ src: work.media.gif, caption: `${work.title} · 循环动态实录`, isGif: true }]
       : []),
     ...work.media.gallery.map((g) => ({ src: g.src, caption: g.caption })),
   ];
 
   const isGif = Boolean(work.media.gif && showGif);
-  const heroSrc = isGif ? work.media.gif! : work.media.hero;
 
   return (
     <div className="dr-root" data-volume={work.volume}>
@@ -88,14 +92,23 @@ export function WorkArchivePage({
               aria-hidden="true"
               className="dr-frame-ambient"
             />
-            <img
-              src={heroSrc}
+            <ProgressiveReelImage
+              heroSrc={work.media.hero}
+              motionSrc={work.media.gif}
+              showMotion={showGif}
               alt={work.title}
-              className="dr-frame-media is-contain"
+              contain
+              onStatusChange={setReelStatus}
             />
             <div className="dr-frame-badge">
               <span className="dr-frame-badge-dot" />
-              <span>{isGif ? "LOOPING GIF · 实录循环" : "4K ARCHIVAL PLATE"}</span>
+              <span>
+                {isGif
+                  ? reelStatus === "playing"
+                    ? "LOOPING REEL · 实录循环"
+                    : "LOADING REEL · 动态载入中..."
+                  : "4K ARCHIVAL PLATE"}
+              </span>
             </div>
           </div>
 

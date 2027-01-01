@@ -11,6 +11,10 @@ import type {
 import { DarkroomEffects } from "./DarkroomEffects";
 import { DarkroomLightbox, type LightboxPlate } from "./DarkroomLightbox";
 import { DossierDrawer, type DrawerMode } from "./DossierDrawer";
+import {
+  ProgressiveReelImage,
+  type ReelLoadStatus,
+} from "./ProgressiveReelImage";
 
 interface DarkroomPortfolioProps {
   site: ChronologySiteConfig;
@@ -57,6 +61,8 @@ export function DarkroomPortfolio({
   const [hoveredHomeVol, setHoveredHomeVol] = useState<VolumeId | null>(null);
   const [activeSlug, setActiveSlug] = useState<string>(works[0]?.slug ?? "");
   const [showGif, setShowGif] = useState<boolean>(true);
+  const [reelStatus, setReelStatus] = useState<ReelLoadStatus>("still");
+  const [reelRetryToken, setReelRetryToken] = useState<number>(0);
   const [drawerMode, setDrawerMode] = useState<DrawerMode | null>(null);
   const [stagePhase, setStagePhase] = useState<"idle" | "leaving" | "entering">("idle");
   const [shutterOn, setShutterOn] = useState<boolean>(false);
@@ -256,11 +262,27 @@ export function DarkroomPortfolio({
   }, [overlayOpen, viewMode, stepWork]);
 
   const isGifActive = Boolean(activeWork.media.gif && showGif);
-  const displayMediaSrc = isGifActive
-    ? activeWork.media.gif!
-    : activeWork.media.hero;
 
-  // Note: temporary-dwelling now uses full-bleed 16:9 3x3 nine-grid GIF & hero (zero letterbox!)
+  // Quietly warm next work's lightweight hero & animated WebP after current work settles
+  useEffect(() => {
+    if (viewMode !== "stage" || overlayOpen) return;
+    if (isGifActive && reelStatus === "loading") return;
+    const nextWork = works[(globalIdx + 1) % works.length];
+    if (!nextWork) return;
+    const timer = window.setTimeout(() => {
+      const preloadHero = new window.Image();
+      preloadHero.decoding = "async";
+      preloadHero.src = nextWork.media.hero;
+      if (nextWork.media.gif) {
+        const preloadMotion = new window.Image();
+        preloadMotion.decoding = "async";
+        preloadMotion.src = nextWork.media.gif;
+      }
+    }, 350);
+    return () => window.clearTimeout(timer);
+  }, [viewMode, overlayOpen, isGifActive, reelStatus, works, globalIdx]);
+
+  // Note: temporary-dwelling now uses full-bleed 16:9 3x3 nine-grid & hero (zero letterbox!)
   const useContain = isGifActive
     ? activeWork.media.gifAspect !== "landscape" ||
       activeWork.slug === "extra-time"
@@ -610,6 +632,7 @@ export function DarkroomPortfolio({
                   <img
                     src={item.media.stamp}
                     alt={item.title}
+                    decoding="async"
                     className="dr-stamp-img"
                   />
                   <span className="dr-stamp-code">{item.index}</span>
@@ -648,29 +671,51 @@ export function DarkroomPortfolio({
                 }
               }}
             >
-              {/* Ambient Blurred Backdrop ensures zero awkward empty bars on square/vertical media */}
-              <img
-                src={activeWork.media.hero}
-                alt=""
-                aria-hidden="true"
-                className="dr-frame-ambient"
-              />
-              <img
-                key={displayMediaSrc}
-                src={displayMediaSrc}
+              {/* Only mount blurred backdrop when aspect ratio requires contain framing */}
+              {useContain && (
+                <img
+                  src={activeWork.media.hero}
+                  alt=""
+                  aria-hidden="true"
+                  decoding="async"
+                  className="dr-frame-ambient"
+                />
+              )}
+              <ProgressiveReelImage
+                heroSrc={activeWork.media.hero}
+                motionSrc={activeWork.media.gif}
+                showMotion={showGif}
                 alt={`${activeWork.title} — ${activeWork.subtitle}`}
-                className={`dr-frame-media ${useContain ? "is-contain" : ""}`}
+                contain={useContain}
+                retryToken={reelRetryToken}
+                onStatusChange={setReelStatus}
               />
 
               <div className="dr-frame-badge">
                 <span className="dr-frame-badge-dot" />
                 <span>
                   {isGifActive
-                    ? "LOOPING GIF · 实录循环"
+                    ? reelStatus === "playing"
+                      ? "LOOPING REEL · 实录循环"
+                      : reelStatus === "error"
+                        ? "4K STILL · 静帧保底"
+                        : "LOADING REEL · 动态载入中..."
                     : activeWork.media.gif
                       ? "4K STILL · 静帧原图"
                       : "4K ARCHIVAL PLATE"}
                 </span>
+                {isGifActive && reelStatus === "error" && (
+                  <button
+                    type="button"
+                    className="dr-frame-badge-retry"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      setReelRetryToken((n) => n + 1);
+                    }}
+                  >
+                    重试 ↻
+                  </button>
+                )}
               </div>
 
               <div className="dr-frame-loupe-hint">LOUPE 2.0× · 点击全屏</div>
@@ -686,6 +731,7 @@ export function DarkroomPortfolio({
               <img
                 src={activeWork.media.secondary}
                 alt={activeWork.media.secondaryCaption}
+                decoding="async"
                 className="dr-polaroid-img"
               />
               <span className="dr-polaroid-cap">{activeWork.media.secondaryCaption}</span>

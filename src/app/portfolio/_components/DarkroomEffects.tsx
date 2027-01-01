@@ -30,7 +30,7 @@ export function DarkroomEffects({
     lensUrlRef.current = lensImageUrl;
   }, [lensImageUrl]);
 
-  // 1. Non-synchronous Dust Motes Canvas (28 independent prime-frequency particles)
+  // 1. Non-synchronous Dust Motes Canvas (24fps cinema cadence, 1x dpr for zero GPU jank)
   useEffect(() => {
     const canvas = canvasRef.current;
     if (!canvas) return;
@@ -40,34 +40,36 @@ export function DarkroomEffects({
     let rafId = 0;
     let w = window.innerWidth;
     let h = window.innerHeight;
-    const dpr = Math.min(window.devicePixelRatio || 1, 2);
 
     const resize = () => {
       w = window.innerWidth;
       h = window.innerHeight;
-      canvas.width = Math.floor(w * dpr);
-      canvas.height = Math.floor(h * dpr);
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      canvas.width = Math.floor(w);
+      canvas.height = Math.floor(h);
+      ctx.setTransform(1, 0, 0, 1, 0, 0);
     };
     resize();
     window.addEventListener("resize", resize);
 
-    const count = 28;
+    const count = 24;
     const motes = Array.from({ length: count }, (_, idx) => ({
       x: Math.random() * w,
       y: Math.random() * h,
-      r: 0.7 + Math.random() * 1.6,
-      vx: (Math.random() - 0.5) * 0.14,
-      vy: -0.1 - Math.random() * 0.28,
+      r: 0.8 + Math.random() * 1.4,
+      vx: (Math.random() - 0.5) * 0.28,
+      vy: -0.22 - Math.random() * 0.45,
       phase: Math.random() * Math.PI * 2,
       freq: 0.45 + ((idx * 17) % 13) * 0.11,
       warm: idx % 3 === 0,
     }));
 
     const start = performance.now();
+    let lastDraw = 0;
     const render = (now: number) => {
       rafId = requestAnimationFrame(render);
       if (document.hidden || overlayRef.current) return;
+      if (now - lastDraw < 42) return; // ~24fps cinema cadence
+      lastDraw = now;
       ctx.clearRect(0, 0, w, h);
       const t = (now - start) * 0.001;
       for (const m of motes) {
