@@ -12,8 +12,10 @@ import { DarkroomEffects } from "./DarkroomEffects";
 import { DarkroomLightbox, type LightboxPlate } from "./DarkroomLightbox";
 import { DossierDrawer, type DrawerMode } from "./DossierDrawer";
 import {
+  preloadReelToCache,
   ProgressiveReelImage,
   type ReelLoadStatus,
+  type ReelProgressInfo,
 } from "./ProgressiveReelImage";
 
 interface DarkroomPortfolioProps {
@@ -62,6 +64,12 @@ export function DarkroomPortfolio({
   const [activeSlug, setActiveSlug] = useState<string>(works[0]?.slug ?? "");
   const [showGif, setShowGif] = useState<boolean>(true);
   const [reelStatus, setReelStatus] = useState<ReelLoadStatus>("still");
+  const [reelProgress, setReelProgress] = useState<ReelProgressInfo>({
+    percent: 0,
+    loadedKB: 0,
+    totalKB: 0,
+    attempt: 0,
+  });
   const [reelRetryToken, setReelRetryToken] = useState<number>(0);
   const [drawerMode, setDrawerMode] = useState<DrawerMode | null>(null);
   const [stagePhase, setStagePhase] = useState<"idle" | "leaving" | "entering">("idle");
@@ -263,7 +271,7 @@ export function DarkroomPortfolio({
 
   const isGifActive = Boolean(activeWork.media.gif && showGif);
 
-  // Quietly warm next work's lightweight hero & animated WebP after current work settles
+  // Quietly warm next work's lightweight hero & animated WebP into session blob cache
   useEffect(() => {
     if (viewMode !== "stage" || overlayOpen) return;
     if (isGifActive && reelStatus === "loading") return;
@@ -274,9 +282,7 @@ export function DarkroomPortfolio({
       preloadHero.decoding = "async";
       preloadHero.src = nextWork.media.hero;
       if (nextWork.media.gif) {
-        const preloadMotion = new window.Image();
-        preloadMotion.decoding = "async";
-        preloadMotion.src = nextWork.media.gif;
+        void preloadReelToCache(nextWork.media.gif);
       }
     }, 350);
     return () => window.clearTimeout(timer);
@@ -689,6 +695,7 @@ export function DarkroomPortfolio({
                 contain={useContain}
                 retryToken={reelRetryToken}
                 onStatusChange={setReelStatus}
+                onProgressChange={setReelProgress}
               />
 
               <div className="dr-frame-badge">
@@ -699,7 +706,7 @@ export function DarkroomPortfolio({
                       ? "LOOPING REEL · 实录循环"
                       : reelStatus === "error"
                         ? "4K STILL · 静帧保底"
-                        : "LOADING REEL · 动态载入中..."
+                        : `LOADING REEL · ${Math.round(reelProgress.percent)}%`
                     : activeWork.media.gif
                       ? "4K STILL · 静帧原图"
                       : "4K ARCHIVAL PLATE"}

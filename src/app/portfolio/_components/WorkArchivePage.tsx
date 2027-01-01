@@ -8,6 +8,7 @@ import { DarkroomLightbox, type LightboxPlate } from "./DarkroomLightbox";
 import {
   ProgressiveReelImage,
   type ReelLoadStatus,
+  type ReelProgressInfo,
 } from "./ProgressiveReelImage";
 
 interface WorkArchivePageProps {
@@ -25,6 +26,12 @@ export function WorkArchivePage({
 }: WorkArchivePageProps) {
   const [showGif, setShowGif] = useState(true);
   const [reelStatus, setReelStatus] = useState<ReelLoadStatus>("still");
+  const [reelProgress, setReelProgress] = useState<ReelProgressInfo>({
+    percent: 0,
+    loadedKB: 0,
+    totalKB: 0,
+    attempt: 0,
+  });
   const [lightboxIdx, setLightboxIdx] = useState<number | null>(null);
 
   const plates: LightboxPlate[] = [
@@ -99,6 +106,7 @@ export function WorkArchivePage({
               alt={work.title}
               contain
               onStatusChange={setReelStatus}
+              onProgressChange={setReelProgress}
             />
             <div className="dr-frame-badge">
               <span className="dr-frame-badge-dot" />
@@ -106,7 +114,7 @@ export function WorkArchivePage({
                 {isGif
                   ? reelStatus === "playing"
                     ? "LOOPING REEL · 实录循环"
-                    : "LOADING REEL · 动态载入中..."
+                    : `LOADING REEL · ${Math.round(reelProgress.percent)}%`
                   : "4K ARCHIVAL PLATE"}
               </span>
             </div>
